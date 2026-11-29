@@ -1,0 +1,6 @@
+ranking_rule	minimum_bilateral_span_pct	D330	ALT332	tie	no_eligible	denominator
+global_identity	0	75	0	0	0	75
+global_normalized_score	0	74	1	0	0	75
+local_bits	70	16	55	4	0	75
+local_coverage_weighted_bits	70	63	12	0	0	75
+local_bits	80	14	3	0	58	75

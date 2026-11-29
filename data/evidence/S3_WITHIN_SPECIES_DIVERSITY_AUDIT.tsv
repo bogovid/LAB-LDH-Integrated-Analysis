@@ -1,0 +1,221 @@
+scope	cohort	sampled_assemblies	unique_full_length_proteins	eligible_loci	carrier_assemblies	ANN_sequence_diversity_logical_row	placement
+full_manifest	L309	507	42	453	453	2	SUPPLEMENTARY
+full_manifest	L320	507	25	457	457	3	SUPPLEMENTARY
+full_manifest	D330	507	67	450	449	4	SUPPLEMENTARY
+full_manifest	ALT332	507	13	462	462	5	SUPPLEMENTARY
+Akkermansia muciniphila	L309	1	0	0	0		SUPPLEMENTARY
+Akkermansia muciniphila	L320	1	0	0	0		SUPPLEMENTARY
+Akkermansia muciniphila	D330	1	0	0	0		SUPPLEMENTARY
+Akkermansia muciniphila	ALT332	1	0	0	0		SUPPLEMENTARY
+Bacillus clausii	L309	1	0	0	0		SUPPLEMENTARY
+Bacillus clausii	L320	1	0	0	0		SUPPLEMENTARY
+Bacillus clausii	D330	1	0	0	0		SUPPLEMENTARY
+Bacillus clausii	ALT332	1	0	0	0		SUPPLEMENTARY
+Bacillus coagulans	L309	1	0	0	0		SUPPLEMENTARY
+Bacillus coagulans	L320	1	0	0	0		SUPPLEMENTARY
+Bacillus coagulans	D330	1	0	0	0		SUPPLEMENTARY
+Bacillus coagulans	ALT332	1	0	0	0		SUPPLEMENTARY
+Bacillus subtilis	L309	1	0	0	0		SUPPLEMENTARY
+Bacillus subtilis	L320	1	0	0	0		SUPPLEMENTARY
+Bacillus subtilis	D330	1	0	0	0		SUPPLEMENTARY
+Bacillus subtilis	ALT332	1	0	0	0		SUPPLEMENTARY
+Bacteroides fragilis	L309	1	0	0	0		SUPPLEMENTARY
+Bacteroides fragilis	L320	1	0	0	0		SUPPLEMENTARY
+Bacteroides fragilis	D330	1	0	0	0		SUPPLEMENTARY
+Bacteroides fragilis	ALT332	1	0	0	0		SUPPLEMENTARY
+Bacteroides xylanisolvens	L309	1	0	0	0		SUPPLEMENTARY
+Bacteroides xylanisolvens	L320	1	0	0	0		SUPPLEMENTARY
+Bacteroides xylanisolvens	D330	1	0	0	0		SUPPLEMENTARY
+Bacteroides xylanisolvens	ALT332	1	0	0	0		SUPPLEMENTARY
+Bifidobacterium adolescentis	L309	1	0	0	0		SUPPLEMENTARY
+Bifidobacterium adolescentis	L320	1	0	0	0		SUPPLEMENTARY
+Bifidobacterium adolescentis	D330	1	0	0	0		SUPPLEMENTARY
+Bifidobacterium adolescentis	ALT332	1	0	0	0		SUPPLEMENTARY
+Bifidobacterium bifidum	L309	1	0	0	0		SUPPLEMENTARY
+Bifidobacterium bifidum	L320	1	0	0	0		SUPPLEMENTARY
+Bifidobacterium bifidum	D330	1	0	0	0		SUPPLEMENTARY
+Bifidobacterium bifidum	ALT332	1	0	0	0		SUPPLEMENTARY
+Bifidobacterium breve	L309	1	0	0	0		SUPPLEMENTARY
+Bifidobacterium breve	L320	1	0	0	0		SUPPLEMENTARY
+Bifidobacterium breve	D330	1	0	0	0		SUPPLEMENTARY
+Bifidobacterium breve	ALT332	1	0	0	0		SUPPLEMENTARY
+Bifidobacterium dentium	L309	1	0	0	0		SUPPLEMENTARY
+Bifidobacterium dentium	L320	1	0	0	0		SUPPLEMENTARY
+Bifidobacterium dentium	D330	1	0	0	0		SUPPLEMENTARY
+Bifidobacterium dentium	ALT332	1	0	0	0		SUPPLEMENTARY
+Bifidobacterium infantis	L309	1	0	0	0		SUPPLEMENTARY
+Bifidobacterium infantis	L320	1	0	0	0		SUPPLEMENTARY
+Bifidobacterium infantis	D330	1	0	0	0		SUPPLEMENTARY
+Bifidobacterium infantis	ALT332	1	0	0	0		SUPPLEMENTARY
+Bifidobacterium lactis	L309	1	0	0	0		SUPPLEMENTARY
+Bifidobacterium lactis	L320	1	0	0	0		SUPPLEMENTARY
+Bifidobacterium lactis	D330	1	0	0	0		SUPPLEMENTARY
+Bifidobacterium lactis	ALT332	1	0	0	0		SUPPLEMENTARY
+Bifidobacterium longum	L309	1	0	0	0		SUPPLEMENTARY
+Bifidobacterium longum	L320	1	0	0	0		SUPPLEMENTARY
+Bifidobacterium longum	D330	1	0	0	0		SUPPLEMENTARY
+Bifidobacterium longum	ALT332	1	0	0	0		SUPPLEMENTARY
+Bifidobacterium pseudolongum	L309	1	0	0	0		SUPPLEMENTARY
+Bifidobacterium pseudolongum	L320	1	0	0	0		SUPPLEMENTARY
+Bifidobacterium pseudolongum	D330	1	0	0	0		SUPPLEMENTARY
+Bifidobacterium pseudolongum	ALT332	1	0	0	0		SUPPLEMENTARY
+Clostridium butyricum	L309	1	0	0	0		SUPPLEMENTARY
+Clostridium butyricum	L320	1	0	0	0		SUPPLEMENTARY
+Clostridium butyricum	D330	1	0	0	0		SUPPLEMENTARY
+Clostridium butyricum	ALT332	1	0	0	0		SUPPLEMENTARY
+Enterococcus faecalis	L309	1	0	0	0		SUPPLEMENTARY
+Enterococcus faecalis	L320	1	0	0	0		SUPPLEMENTARY
+Enterococcus faecalis	D330	1	0	0	0		SUPPLEMENTARY
+Enterococcus faecalis	ALT332	1	0	0	0		SUPPLEMENTARY
+Enterococcus faecium	L309	1	0	0	0		SUPPLEMENTARY
+Enterococcus faecium	L320	1	0	0	0		SUPPLEMENTARY
+Enterococcus faecium	D330	1	0	0	0		SUPPLEMENTARY
+Enterococcus faecium	ALT332	1	0	0	0		SUPPLEMENTARY
+Enterococcus mundtii	L309	1	0	0	0		SUPPLEMENTARY
+Enterococcus mundtii	L320	1	0	0	0		SUPPLEMENTARY
+Enterococcus mundtii	D330	1	0	0	0		SUPPLEMENTARY
+Enterococcus mundtii	ALT332	1	0	0	0		SUPPLEMENTARY
+Escherichia coli Nissle 1917	L309	1	0	0	0		SUPPLEMENTARY
+Escherichia coli Nissle 1917	L320	1	0	0	0		SUPPLEMENTARY
+Escherichia coli Nissle 1917	D330	1	0	0	0		SUPPLEMENTARY
+Escherichia coli Nissle 1917	ALT332	1	0	0	0		SUPPLEMENTARY
+Faecalibacterium prausnitzii	L309	1	0	0	0		SUPPLEMENTARY
+Faecalibacterium prausnitzii	L320	1	0	0	0		SUPPLEMENTARY
+Faecalibacterium prausnitzii	D330	1	0	0	0		SUPPLEMENTARY
+Faecalibacterium prausnitzii	ALT332	1	0	0	0		SUPPLEMENTARY
+Lactiplantibacillus argentoratensis	L309	16	3	16	16	6	MAIN
+Lactiplantibacillus argentoratensis	L320	16	1	16	16	7	MAIN
+Lactiplantibacillus argentoratensis	D330	16	5	16	16	8	MAIN
+Lactiplantibacillus argentoratensis	ALT332	16	1	16	16	9	MAIN
+Lactiplantibacillus brownii	L309	1	0	0	0		SUPPLEMENTARY
+Lactiplantibacillus brownii	L320	1	1	1	1		SUPPLEMENTARY
+Lactiplantibacillus brownii	D330	1	1	1	1		SUPPLEMENTARY
+Lactiplantibacillus brownii	ALT332	1	1	1	1		SUPPLEMENTARY
+Lactiplantibacillus carotarum	L309	1	0	0	0		SUPPLEMENTARY
+Lactiplantibacillus carotarum	L320	1	0	0	0		SUPPLEMENTARY
+Lactiplantibacillus carotarum	D330	1	1	1	1		SUPPLEMENTARY
+Lactiplantibacillus carotarum	ALT332	1	1	1	1		SUPPLEMENTARY
+Lactiplantibacillus kimchii	L309	1	0	0	0		SUPPLEMENTARY
+Lactiplantibacillus kimchii	L320	1	1	1	1		SUPPLEMENTARY
+Lactiplantibacillus kimchii	D330	1	1	1	1		SUPPLEMENTARY
+Lactiplantibacillus kimchii	ALT332	1	1	1	1		SUPPLEMENTARY
+Lactiplantibacillus koreensis	L309	1	0	0	0		SUPPLEMENTARY
+Lactiplantibacillus koreensis	L320	1	1	1	1		SUPPLEMENTARY
+Lactiplantibacillus koreensis	D330	1	1	1	1		SUPPLEMENTARY
+Lactiplantibacillus koreensis	ALT332	1	1	1	1		SUPPLEMENTARY
+Lactiplantibacillus paraplantarum	L309	9	4	9	9	10	MAIN
+Lactiplantibacillus paraplantarum	L320	9	3	9	9	11	MAIN
+Lactiplantibacillus paraplantarum	D330	9	4	9	9	12	MAIN
+Lactiplantibacillus paraplantarum	ALT332	9	1	9	9	13	MAIN
+Lactiplantibacillus pentosus	L309	21	5	21	21	14	MAIN
+Lactiplantibacillus pentosus	L320	21	3	20	20	15	MAIN
+Lactiplantibacillus pentosus	D330	21	14	21	21	16	MAIN
+Lactiplantibacillus pentosus	ALT332	21	1	21	21	17	MAIN
+Lactiplantibacillus plantarum	L309	411	30	406	406	18	MAIN
+Lactiplantibacillus plantarum	L320	411	12	404	404	19	MAIN
+Lactiplantibacillus plantarum	D330	411	40	399	398	20	MAIN
+Lactiplantibacillus plantarum	ALT332	411	7	411	411	21	MAIN
+Lactiplantibacillus xiangfangensis	L309	1	1	1	1		SUPPLEMENTARY
+Lactiplantibacillus xiangfangensis	L320	1	1	1	1		SUPPLEMENTARY
+Lactiplantibacillus xiangfangensis	D330	1	1	1	1		SUPPLEMENTARY
+Lactiplantibacillus xiangfangensis	ALT332	1	1	1	1		SUPPLEMENTARY
+Lactobacillus acidophilus	L309	1	0	0	0		SUPPLEMENTARY
+Lactobacillus acidophilus	L320	1	0	0	0		SUPPLEMENTARY
+Lactobacillus acidophilus	D330	1	0	0	0		SUPPLEMENTARY
+Lactobacillus acidophilus	ALT332	1	0	0	0		SUPPLEMENTARY
+Lactobacillus brevis	L309	1	0	0	0		SUPPLEMENTARY
+Lactobacillus brevis	L320	1	1	1	1		SUPPLEMENTARY
+Lactobacillus brevis	D330	1	0	0	0		SUPPLEMENTARY
+Lactobacillus brevis	ALT332	1	0	0	0		SUPPLEMENTARY
+Lactobacillus casei	L309	1	0	0	0		SUPPLEMENTARY
+Lactobacillus casei	L320	1	0	0	0		SUPPLEMENTARY
+Lactobacillus casei	D330	1	0	0	0		SUPPLEMENTARY
+Lactobacillus casei	ALT332	1	0	0	0		SUPPLEMENTARY
+Lactobacillus crispatus	L309	1	0	0	0		SUPPLEMENTARY
+Lactobacillus crispatus	L320	1	0	0	0		SUPPLEMENTARY
+Lactobacillus crispatus	D330	1	0	0	0		SUPPLEMENTARY
+Lactobacillus crispatus	ALT332	1	0	0	0		SUPPLEMENTARY
+Lactobacillus delbrueckii subsp. bulgaricus	L309	1	0	0	0		SUPPLEMENTARY
+Lactobacillus delbrueckii subsp. bulgaricus	L320	1	0	0	0		SUPPLEMENTARY
+Lactobacillus delbrueckii subsp. bulgaricus	D330	1	0	0	0		SUPPLEMENTARY
+Lactobacillus delbrueckii subsp. bulgaricus	ALT332	1	0	0	0		SUPPLEMENTARY
+Lactobacillus farciminis	L309	1	0	0	0		SUPPLEMENTARY
+Lactobacillus farciminis	L320	1	0	0	0		SUPPLEMENTARY
+Lactobacillus farciminis	D330	1	0	0	0		SUPPLEMENTARY
+Lactobacillus farciminis	ALT332	1	0	0	0		SUPPLEMENTARY
+Lactobacillus fermentum	L309	1	0	0	0		SUPPLEMENTARY
+Lactobacillus fermentum	L320	1	0	0	0		SUPPLEMENTARY
+Lactobacillus fermentum	D330	1	0	0	0		SUPPLEMENTARY
+Lactobacillus fermentum	ALT332	1	0	0	0		SUPPLEMENTARY
+Lactobacillus gasseri	L309	1	0	0	0		SUPPLEMENTARY
+Lactobacillus gasseri	L320	1	0	0	0		SUPPLEMENTARY
+Lactobacillus gasseri	D330	1	0	0	0		SUPPLEMENTARY
+Lactobacillus gasseri	ALT332	1	0	0	0		SUPPLEMENTARY
+Lactobacillus helveticus	L309	1	0	0	0		SUPPLEMENTARY
+Lactobacillus helveticus	L320	1	0	0	0		SUPPLEMENTARY
+Lactobacillus helveticus	D330	1	0	0	0		SUPPLEMENTARY
+Lactobacillus helveticus	ALT332	1	0	0	0		SUPPLEMENTARY
+Lactobacillus johnsonii	L309	1	0	0	0		SUPPLEMENTARY
+Lactobacillus johnsonii	L320	1	0	0	0		SUPPLEMENTARY
+Lactobacillus johnsonii	D330	1	0	0	0		SUPPLEMENTARY
+Lactobacillus johnsonii	ALT332	1	0	0	0		SUPPLEMENTARY
+Lactobacillus murinus	L309	1	0	0	0		SUPPLEMENTARY
+Lactobacillus murinus	L320	1	1	1	1		SUPPLEMENTARY
+Lactobacillus murinus	D330	1	0	0	0		SUPPLEMENTARY
+Lactobacillus murinus	ALT332	1	0	0	0		SUPPLEMENTARY
+Lactobacillus paracasei	L309	1	0	0	0		SUPPLEMENTARY
+Lactobacillus paracasei	L320	1	0	0	0		SUPPLEMENTARY
+Lactobacillus paracasei	D330	1	0	0	0		SUPPLEMENTARY
+Lactobacillus paracasei	ALT332	1	0	0	0		SUPPLEMENTARY
+Lactobacillus rhamnosus	L309	1	0	0	0		SUPPLEMENTARY
+Lactobacillus rhamnosus	L320	1	0	0	0		SUPPLEMENTARY
+Lactobacillus rhamnosus	D330	1	0	0	0		SUPPLEMENTARY
+Lactobacillus rhamnosus	ALT332	1	0	0	0		SUPPLEMENTARY
+Lactobacillus sakei	L309	1	0	0	0		SUPPLEMENTARY
+Lactobacillus sakei	L320	1	0	0	0		SUPPLEMENTARY
+Lactobacillus sakei	D330	1	0	0	0		SUPPLEMENTARY
+Lactobacillus sakei	ALT332	1	0	0	0		SUPPLEMENTARY
+Lactobacillus salivarius	L309	1	0	0	0		SUPPLEMENTARY
+Lactobacillus salivarius	L320	1	1	1	1		SUPPLEMENTARY
+Lactobacillus salivarius	D330	1	0	0	0		SUPPLEMENTARY
+Lactobacillus salivarius	ALT332	1	0	0	0		SUPPLEMENTARY
+Lactococcus lactis	L309	1	0	0	0		SUPPLEMENTARY
+Lactococcus lactis	L320	1	0	0	0		SUPPLEMENTARY
+Lactococcus lactis	D330	1	0	0	0		SUPPLEMENTARY
+Lactococcus lactis	ALT332	1	0	0	0		SUPPLEMENTARY
+Leuconostoc argentinum	L309	1	0	0	0		SUPPLEMENTARY
+Leuconostoc argentinum	L320	1	0	0	0		SUPPLEMENTARY
+Leuconostoc argentinum	D330	1	0	0	0		SUPPLEMENTARY
+Leuconostoc argentinum	ALT332	1	0	0	0		SUPPLEMENTARY
+Leuconostoc citreum	L309	1	0	0	0		SUPPLEMENTARY
+Leuconostoc citreum	L320	1	0	0	0		SUPPLEMENTARY
+Leuconostoc citreum	D330	1	0	0	0		SUPPLEMENTARY
+Leuconostoc citreum	ALT332	1	0	0	0		SUPPLEMENTARY
+Leuconostoc mesenteroides	L309	1	0	0	0		SUPPLEMENTARY
+Leuconostoc mesenteroides	L320	1	0	0	0		SUPPLEMENTARY
+Leuconostoc mesenteroides	D330	1	0	0	0		SUPPLEMENTARY
+Leuconostoc mesenteroides	ALT332	1	0	0	0		SUPPLEMENTARY
+Pediococcus pentosaceus	L309	1	0	0	0		SUPPLEMENTARY
+Pediococcus pentosaceus	L320	1	1	1	1		SUPPLEMENTARY
+Pediococcus pentosaceus	D330	1	0	0	0		SUPPLEMENTARY
+Pediococcus pentosaceus	ALT332	1	0	0	0		SUPPLEMENTARY
+Propionibacterium freudenreichii subsp. shermanii	L309	1	0	0	0		SUPPLEMENTARY
+Propionibacterium freudenreichii subsp. shermanii	L320	1	0	0	0		SUPPLEMENTARY
+Propionibacterium freudenreichii subsp. shermanii	D330	1	0	0	0		SUPPLEMENTARY
+Propionibacterium freudenreichii subsp. shermanii	ALT332	1	0	0	0		SUPPLEMENTARY
+Streptococcus thermophilus	L309	1	0	0	0		SUPPLEMENTARY
+Streptococcus thermophilus	L320	1	0	0	0		SUPPLEMENTARY
+Streptococcus thermophilus	D330	1	0	0	0		SUPPLEMENTARY
+Streptococcus thermophilus	ALT332	1	0	0	0		SUPPLEMENTARY
+Weissella cibaria	L309	1	0	0	0		SUPPLEMENTARY
+Weissella cibaria	L320	1	0	0	0		SUPPLEMENTARY
+Weissella cibaria	D330	1	0	0	0		SUPPLEMENTARY
+Weissella cibaria	ALT332	1	0	0	0		SUPPLEMENTARY
+Weissella confusa	L309	1	0	0	0		SUPPLEMENTARY
+Weissella confusa	L320	1	0	0	0		SUPPLEMENTARY
+Weissella confusa	D330	1	0	0	0		SUPPLEMENTARY
+Weissella confusa	ALT332	1	0	0	0		SUPPLEMENTARY
+Weissella koreensis	L309	1	0	0	0		SUPPLEMENTARY
+Weissella koreensis	L320	1	0	0	0		SUPPLEMENTARY
+Weissella koreensis	D330	1	0	0	0		SUPPLEMENTARY
+Weissella koreensis	ALT332	1	0	0	0		SUPPLEMENTARY

@@ -1,0 +1,191 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="511.2pt" height="208.8pt" viewBox="0 0 511.2 208.8" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib Figure 2 v001</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 208.8 
+L 511.2 208.8 
+L 511.2 0 
+L 0 0 
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 20.572733 115.391232 
+L 490.627267 115.391232 
+L 490.627267 95.371488 
+L 20.572733 95.371488 
+z
+" clip-path="url(#p4c246b6578)" style="fill: #eaf3f8"/>
+   </g>
+   <g id="patch_3">
+    <path d="M 20.572733 158.963616 
+L 490.627267 158.963616 
+L 490.627267 138.943872 
+L 20.572733 138.943872 
+z
+" clip-path="url(#p4c246b6578)" style="fill: #f1f5f8"/>
+   </g>
+   <g id="line2d_1">
+    <path d="M 20.572733 65.1456 
+L 490.627267 65.1456 
+" clip-path="url(#p4c246b6578)" style="fill: none; stroke: #d9e2e9; stroke-width: 0.65; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_2">
+    <path d="M 20.572733 93.801312 
+L 490.627267 93.801312 
+" clip-path="url(#p4c246b6578)" style="fill: none; stroke: #d9e2e9; stroke-width: 0.65; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_3">
+    <path d="M 20.572733 181.92744 
+L 490.627267 181.92744 
+" clip-path="url(#p4c246b6578)" style="fill: none; stroke: #d9e2e9; stroke-width: 0.65; stroke-linecap: square"/>
+   </g>
+   <g id="text_1">
+    <text style="font-weight: 700; font-size: 13px; font-family: 'Arial'; text-anchor: start; fill: #18283b" x="20.572733" y="20.423218" transform="rotate(-0 20.572733 20.423218)">A</text>
+   </g>
+   <g id="text_2">
+    <text style="font-weight: 700; font-size: 10.2px; font-family: 'Arial'; text-anchor: start; fill: #18283b" x="45.719683" y="19.698509" transform="rotate(-0 45.719683 19.698509)">SA1 diversity and cohort occupancy within species</text>
+   </g>
+   <g id="text_3">
+    <text style="font-size: 8.3px; font-family: 'Arial'; text-anchor: start; fill: #45596d" x="20.572733" y="41.189373" transform="rotate(-0 20.572733 41.189373)">411 of 507 sampled assemblies are L. plantarum.</text>
+   </g>
+   <g id="text_4">
+    <text style="font-size: 8.1px; font-family: 'Arial'; text-anchor: start; fill: #45596d" x="20.572733" y="56.643024" transform="rotate(-0 20.572733 56.643024)">Cohort cells show exact proteins / eligible loci / carrier assemblies.</text>
+   </g>
+   <g id="text_5">
+    <text style="font-weight: 700; font-size: 8px; font-family: 'Arial'; text-anchor: start; fill: #45596d" x="24.441494" y="81.347497" transform="rotate(-0 24.441494 81.347497)">Species</text>
+   </g>
+   <g id="text_6">
+    <text style="font-weight: 700; font-size: 7.5px; font-family: 'Arial'; fill: #45596d" transform="translate(133.096164 77.136681)">Sampled</text>
+    <text style="font-weight: 700; font-size: 7.5px; font-family: 'Arial'; fill: #45596d" transform="translate(128.504758 85.299523)">assemblies</text>
+   </g>
+   <g id="text_7">
+    <text style="font-weight: 700; font-size: 7.5px; font-family: 'Arial'; fill: #45596d" transform="translate(178.951977 77.136681)">All cohorts</text>
+    <text style="font-weight: 700; font-size: 7.5px; font-family: 'Arial'; fill: #45596d" transform="translate(183.116235 85.299523)">detected</text>
+   </g>
+   <g id="text_8">
+    <text style="font-weight: 700; font-size: 8px; font-family: 'Arial'; text-anchor: middle; fill: #45596d" x="257.050786" y="81.347497" transform="rotate(-0 257.050786 81.347497)">L309</text>
+   </g>
+   <g id="text_9">
+    <text style="font-weight: 700; font-size: 8px; font-family: 'Arial'; text-anchor: middle; fill: #45596d" x="328.13928" y="81.347497" transform="rotate(-0 328.13928 81.347497)">L320</text>
+   </g>
+   <g id="text_10">
+    <text style="font-weight: 700; font-size: 8px; font-family: 'Arial'; text-anchor: middle; fill: #45596d" x="398.744179" y="81.347497" transform="rotate(-0 398.744179 81.347497)">D330</text>
+   </g>
+   <g id="text_11">
+    <text style="font-weight: 700; font-size: 8px; font-family: 'Arial'; text-anchor: middle; fill: #45596d" x="463.545936" y="81.347497" transform="rotate(-0 463.545936 81.347497)">ALT332</text>
+   </g>
+   <g id="text_12">
+    <text style="font-style: italic; font-weight: 700; font-size: 8.1px; font-family: 'Arial'; text-anchor: start; fill: #18283b" x="24.441494" y="107.477551" transform="rotate(-0 24.441494 107.477551)">L. plantarum</text>
+   </g>
+   <g id="text_13">
+    <text style="font-weight: 700; font-size: 8.15px; font-family: 'Arial'; text-anchor: middle; fill: #18283b" x="148.725461" y="107.490491" transform="rotate(-0 148.725461 107.490491)">411</text>
+   </g>
+   <g id="text_14">
+    <text style="font-weight: 700; font-size: 8.15px; font-family: 'Arial'; text-anchor: middle; fill: #18283b" x="198.535766" y="107.490491" transform="rotate(-0 198.535766 107.490491)">387</text>
+   </g>
+   <g id="text_15">
+    <text style="font-weight: 700; font-size: 7.7px; font-family: 'Arial'; text-anchor: middle; fill: #18283b" x="257.050786" y="107.374036" transform="rotate(-0 257.050786 107.374036)">30 / 406 / 406</text>
+   </g>
+   <g id="text_16">
+    <text style="font-weight: 700; font-size: 7.7px; font-family: 'Arial'; text-anchor: middle; fill: #18283b" x="328.13928" y="107.374036" transform="rotate(-0 328.13928 107.374036)">12 / 404 / 404</text>
+   </g>
+   <g id="text_17">
+    <text style="font-weight: 700; font-size: 7.7px; font-family: 'Arial'; text-anchor: middle; fill: #18283b" x="398.744179" y="107.374036" transform="rotate(-0 398.744179 107.374036)">40 / 399 / 398</text>
+   </g>
+   <g id="text_18">
+    <text style="font-weight: 700; font-size: 7.7px; font-family: 'Arial'; text-anchor: middle; fill: #18283b" x="463.545936" y="107.374036" transform="rotate(-0 463.545936 107.374036)">7 / 411 / 411</text>
+   </g>
+   <g id="text_19">
+    <text style="font-style: italic; font-size: 8.1px; font-family: 'Arial'; text-anchor: start; fill: #18283b" x="24.441494" y="129.275609" transform="rotate(-0 24.441494 129.275609)">L. pentosus</text>
+   </g>
+   <g id="text_20">
+    <text style="font-size: 8.15px; font-family: 'Arial'; text-anchor: middle; fill: #18283b" x="148.725461" y="129.276683" transform="rotate(-0 148.725461 129.276683)">21</text>
+   </g>
+   <g id="text_21">
+    <text style="font-size: 8.15px; font-family: 'Arial'; text-anchor: middle; fill: #18283b" x="198.535766" y="129.276683" transform="rotate(-0 198.535766 129.276683)">20</text>
+   </g>
+   <g id="text_22">
+    <text style="font-size: 7.7px; font-family: 'Arial'; text-anchor: middle; fill: #18283b" x="257.050786" y="129.160228" transform="rotate(-0 257.050786 129.160228)">5 / 21 / 21</text>
+   </g>
+   <g id="text_23">
+    <text style="font-size: 7.7px; font-family: 'Arial'; text-anchor: middle; fill: #18283b" x="328.13928" y="129.160228" transform="rotate(-0 328.13928 129.160228)">3 / 20 / 20</text>
+   </g>
+   <g id="text_24">
+    <text style="font-size: 7.7px; font-family: 'Arial'; text-anchor: middle; fill: #18283b" x="398.744179" y="129.160228" transform="rotate(-0 398.744179 129.160228)">14 / 21 / 21</text>
+   </g>
+   <g id="text_25">
+    <text style="font-size: 7.7px; font-family: 'Arial'; text-anchor: middle; fill: #18283b" x="463.545936" y="129.160228" transform="rotate(-0 463.545936 129.160228)">1 / 21 / 21</text>
+   </g>
+   <g id="text_26">
+    <text style="font-style: italic; font-size: 8.1px; font-family: 'Arial'; text-anchor: start; fill: #18283b" x="24.441494" y="151.061801" transform="rotate(-0 24.441494 151.061801)">L. argentoratensis</text>
+   </g>
+   <g id="text_27">
+    <text style="font-size: 8.15px; font-family: 'Arial'; text-anchor: middle; fill: #18283b" x="148.725461" y="151.062875" transform="rotate(-0 148.725461 151.062875)">16</text>
+   </g>
+   <g id="text_28">
+    <text style="font-size: 8.15px; font-family: 'Arial'; text-anchor: middle; fill: #18283b" x="198.535766" y="151.062875" transform="rotate(-0 198.535766 151.062875)">16</text>
+   </g>
+   <g id="text_29">
+    <text style="font-size: 7.7px; font-family: 'Arial'; text-anchor: middle; fill: #18283b" x="257.050786" y="150.94642" transform="rotate(-0 257.050786 150.94642)">3 / 16 / 16</text>
+   </g>
+   <g id="text_30">
+    <text style="font-size: 7.7px; font-family: 'Arial'; text-anchor: middle; fill: #18283b" x="328.13928" y="150.94642" transform="rotate(-0 328.13928 150.94642)">1 / 16 / 16</text>
+   </g>
+   <g id="text_31">
+    <text style="font-size: 7.7px; font-family: 'Arial'; text-anchor: middle; fill: #18283b" x="398.744179" y="150.94642" transform="rotate(-0 398.744179 150.94642)">5 / 16 / 16</text>
+   </g>
+   <g id="text_32">
+    <text style="font-size: 7.7px; font-family: 'Arial'; text-anchor: middle; fill: #18283b" x="463.545936" y="150.94642" transform="rotate(-0 463.545936 150.94642)">1 / 16 / 16</text>
+   </g>
+   <g id="text_33">
+    <text style="font-style: italic; font-size: 8.1px; font-family: 'Arial'; text-anchor: start; fill: #18283b" x="24.441494" y="172.847993" transform="rotate(-0 24.441494 172.847993)">L. paraplantarum</text>
+   </g>
+   <g id="text_34">
+    <text style="font-size: 8.15px; font-family: 'Arial'; text-anchor: middle; fill: #18283b" x="148.725461" y="172.849067" transform="rotate(-0 148.725461 172.849067)">9</text>
+   </g>
+   <g id="text_35">
+    <text style="font-size: 8.15px; font-family: 'Arial'; text-anchor: middle; fill: #18283b" x="198.535766" y="172.849067" transform="rotate(-0 198.535766 172.849067)">9</text>
+   </g>
+   <g id="text_36">
+    <text style="font-size: 7.7px; font-family: 'Arial'; text-anchor: middle; fill: #18283b" x="257.050786" y="172.732612" transform="rotate(-0 257.050786 172.732612)">4 / 9 / 9</text>
+   </g>
+   <g id="text_37">
+    <text style="font-size: 7.7px; font-family: 'Arial'; text-anchor: middle; fill: #18283b" x="328.13928" y="172.732612" transform="rotate(-0 328.13928 172.732612)">3 / 9 / 9</text>
+   </g>
+   <g id="text_38">
+    <text style="font-size: 7.7px; font-family: 'Arial'; text-anchor: middle; fill: #18283b" x="398.744179" y="172.732612" transform="rotate(-0 398.744179 172.732612)">4 / 9 / 9</text>
+   </g>
+   <g id="text_39">
+    <text style="font-size: 7.7px; font-family: 'Arial'; text-anchor: middle; fill: #18283b" x="463.545936" y="172.732612" transform="rotate(-0 463.545936 172.732612)">1 / 9 / 9</text>
+   </g>
+   <g id="text_40">
+    <text style="font-size: 7.7px; font-family: 'Arial'; text-anchor: start; fill: #45596d" x="20.572733" y="195.696436" transform="rotate(-0 20.572733 195.696436)">All species with multiple sampled assemblies are shown. Strain labels were incomplete.</text>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="p4c246b6578">
+   <rect x="13.8024" y="6.264" width="483.5952" height="196.272"/>
+  </clipPath>
+ </defs>
+</svg>

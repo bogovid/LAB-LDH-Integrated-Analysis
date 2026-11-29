@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "For citation after authorized release, cite the archived dataset using its assigned persistent identifier."
+title: "JSCS lactate dehydrogenase-related proteins: integrated archive evidence"
+type: dataset
+abstract: "Rights-screened archived results for the JSCS study of annotation, sequence ranking and structural conservation in fermentation-associated lactate dehydrogenase-related proteins. Includes eligible S1–S7 evidence, the archived-results replay script and its inputs, selected artwork including experimental Figure 5B, and frozen figure values. The original study inputs, unpublished manuscript and remaining rights-held material are outside the public candidate."
+authors:
+  - family-names: "Živković"
+    given-names: "Bogovid"
+    affiliation: "Independent Researcher, Kruševac, Serbia"
+    orcid: "https://orcid.org/0000-0002-5107-5921"
+keywords:
+  - "enzyme annotation"
+  - "lactate dehydrogenase-related proteins"
+  - "lactic acid bacteria"
+  - "sequence similarity"
+  - "structural geometry"
+  - "archived research data"

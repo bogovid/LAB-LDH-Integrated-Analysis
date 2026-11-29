@@ -1,0 +1,30 @@
+{
+  "phase": "PEC-SA1 standardized pairwise v001",
+  "scope": {"PEC": 75, "D330": 67, "ALT332": 13, "external_unique": 7, "pair_policy": "All unordered distinct full-sequence pairs from the 162 unique sequences. BLASTP records both directions. No phylogenetic or structural computation."},
+  "local": {
+    "tool": "archive://879ea33f31007bb9/source",
+    "database": "All 162 unique sequences in frozen_comparison.faa, with synthetic short IDs",
+    "arguments": ["-task", "blastp", "-matrix", "BLOSUM62", "-gapopen", "11", "-gapextend", "1", "-word_size", "3", "-seg", "no", "-comp_based_stats", "2", "-evalue", "10", "-max_target_seqs", "500", "-max_hsps", "1", "-num_threads", "1"],
+    "identity": "100 * exact identical residue pairs / alignment columns including gap columns; store counts and recomputed ratio",
+    "coverage": "Percent of the respective full length traversed by inclusive start/end sequence coordinates of the single reported HSP",
+    "hit_status": "NO_HSP when no row at reporting settings; WEAK_EVALUE above 1e-5; WEAK_COVERAGE when either span below 70 percent with E <= 1e-5; PASS otherwise",
+    "E_value_scope": "One fixed database, BLASTP composition-based adjustment mode 2. A significance threshold in this audit is a screening convention."
+  },
+  "global": {
+    "tool": "Bio.Align.PairwiseAligner, Gotoh affine global with BLOSUM62",
+    "gap_open": -11, "gap_extend": -1, "terminal_penalties": "Identical to internal penalties; a gap of length n costs 11+(n-1)",
+    "identity": "100 * exact identical residue pairs / all alignment columns, including terminal and internal gap columns",
+    "coverage": "100 * aligned residue-residue pairs / respective full length",
+    "tie_handling": "Use first optimal traceback in pinned Biopython version and fixed ID order, recording whether multiple optimal paths are reported; global score is optimum. Coverage and identity can depend on traceback.",
+    "E_value": "Not applicable"
+  },
+  "ranking": {
+    "local": "Use PEC query direction, E <= 1e-5, bilateral coverage at 0,70,80,85,90 percent, rank bitscore; additional 70 percent rule weights bitscore by the smaller of the two coverage fractions",
+    "global": "Rank by global identity or normalized global score (2 x pair score / sum of self scores); repeat global identity at bilateral paired coverage >=85 percent",
+    "ties": "Exact equal ranking values within absolute tolerance 1e-9, no winner forced; flag cross-group near ties if the best other group is within 1 percent of the absolute top value",
+    "universes": ["SA1-only", "SA1-plus-external"],
+    "subgroup_context": "Connected components of PEC similarity graphs at global identity >=70,80,90 percent; undirected single-linkage descriptive sensitivity; no phylogenetic inference"
+  },
+  "taxonomic_context": "Unique variant pairs annotated by sets of source species. Plantarum-shared and plantarum-to-other witnesses are nonexclusive; strict plantarum-only to other-only and disjoint-species views are included. No locus-pair weighting.",
+  "QC": ["Frozen sequence SHA-256, disjoint focal datasets and exact source joins", "Separate duplicate external accession alias from unique comparator endpoints", "Full expected pair closure", "Validate BLAST alignment strings against source substrings, scores present, bounds and accounting", "Recalculate affine BLOSUM62 scores from global traceback and check global symmetry on deterministic checks", "Seven comparator endpoints with experimental scope carried separately from exact assay identity", "No source writes and output SHA-256 closure"]
+}

@@ -1,0 +1,216 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="259.2pt" height="313.2pt" viewBox="0 0 259.2 313.2" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib, Figure 1 v001</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 313.2 
+L 259.2 313.2 
+L 259.2 0 
+L 0 0 
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 12.64896 60.38496 
+L 165.481809 60.38496 
+L 165.481809 52.266816 
+L 12.64896 52.266816 
+z
+" clip-path="url(#p142774c882)" style="fill: #24658b"/>
+   </g>
+   <g id="patch_3">
+    <path d="M 165.481809 60.38496 
+L 239.926706 60.38496 
+L 239.926706 52.266816 
+L 165.481809 52.266816 
+z
+" clip-path="url(#p142774c882)" style="fill: #9d4b2c"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 239.926706 60.38496 
+L 246.55104 60.38496 
+L 246.55104 52.266816 
+L 239.926706 52.266816 
+z
+" clip-path="url(#p142774c882)" style="fill: #d7a077"/>
+   </g>
+   <g id="patch_5">
+    <path d="M 13.136256 73.313856 
+L 18.252864 73.313856 
+L 18.252864 67.90176 
+L 13.136256 67.90176 
+z
+" clip-path="url(#p142774c882)" style="fill: #24658b"/>
+   </g>
+   <g id="patch_6">
+    <path d="M 13.136256 86.543424 
+L 18.252864 86.543424 
+L 18.252864 81.131328 
+L 13.136256 81.131328 
+z
+" clip-path="url(#p142774c882)" style="fill: #9d4b2c"/>
+   </g>
+   <g id="patch_7">
+    <path d="M 13.136256 99.772992 
+L 18.252864 99.772992 
+L 18.252864 94.360896 
+L 13.136256 94.360896 
+z
+" clip-path="url(#p142774c882)" style="fill: #b67750"/>
+   </g>
+   <g id="patch_8">
+    <path d="M 12.64896 123.52608 
+L 246.55104 123.52608 
+L 246.55104 109.093824 
+L 12.64896 109.093824 
+z
+" clip-path="url(#p142774c882)" style="fill: #f7efea"/>
+   </g>
+   <g id="patch_9">
+    <path d="M 12.64896 229.061952 
+L 246.55104 229.061952 
+L 246.55104 214.028352 
+L 12.64896 214.028352 
+z
+" clip-path="url(#p142774c882)" style="fill: #eaf4f3"/>
+   </g>
+   <g id="line2d_1">
+    <path d="M 12.64896 42.945984 
+L 246.55104 42.945984 
+" clip-path="url(#p142774c882)" style="fill: none; stroke: #d9e2e9; stroke-width: 0.65"/>
+   </g>
+   <g id="line2d_2">
+    <path d="M 12.64896 155.397312 
+L 246.55104 155.397312 
+" clip-path="url(#p142774c882)" style="fill: none; stroke: #d9e2e9; stroke-width: 0.65"/>
+   </g>
+   <g id="line2d_3">
+    <path d="M 12.64896 194.785344 
+L 246.55104 194.785344 
+" clip-path="url(#p142774c882)" style="fill: none; stroke: #d9e2e9; stroke-width: 0.65"/>
+   </g>
+   <g id="line2d_4">
+    <path d="M 12.64896 247.402944 
+L 246.55104 247.402944 
+" clip-path="url(#p142774c882)" style="fill: none; stroke: #d9e2e9; stroke-width: 0.65"/>
+   </g>
+   <g id="text_1">
+    <text style="font-weight: 700; font-size: 13px; font-family: 'Arial'; text-anchor: start; fill: #18283b" x="12.64896" y="19.851106" transform="rotate(-0 12.64896 19.851106)">B</text>
+   </g>
+   <g id="text_2">
+    <text style="font-weight: 700; font-size: 10.1px; font-family: 'Arial'; text-anchor: start; fill: #18283b" x="33.35904" y="19.100618" transform="rotate(-0 33.35904 19.100618)">Historical screen and SA1 overlap</text>
+   </g>
+   <g id="text_3">
+    <text style="font-weight: 700; font-size: 9.1px; font-family: 'Arial'; text-anchor: start; fill: #18283b" x="12.64896" y="36.882148" transform="rotate(-0 12.64896 36.882148)">Historical D330 screen · 1,483 loci</text>
+   </g>
+   <g id="text_4">
+    <text style="font-size: 8.15px; font-family: 'Arial'; text-anchor: start; fill: #18283b" x="21.663936" y="72.716939" transform="rotate(-0 21.663936 72.716939)">D-LDH EC 1.1.1.28</text>
+   </g>
+   <g id="text_5">
+    <text style="font-size: 8.25px; font-family: 'Arial'; text-anchor: end; fill: #18283b" x="246.55104" y="72.742818" transform="rotate(-0 246.55104 72.742818)">969</text>
+   </g>
+   <g id="text_6">
+    <text style="font-size: 8.15px; font-family: 'Arial'; text-anchor: start; fill: #18283b" x="21.663936" y="85.946507" transform="rotate(-0 21.663936 85.946507)">Partial EC 1.1.1.–</text>
+   </g>
+   <g id="text_7">
+    <text style="font-size: 8.25px; font-family: 'Arial'; text-anchor: end; fill: #18283b" x="246.55104" y="85.972386" transform="rotate(-0 246.55104 85.972386)">472</text>
+   </g>
+   <g id="text_8">
+    <text style="font-size: 8.15px; font-family: 'Arial'; text-anchor: start; fill: #18283b" x="21.663936" y="99.178383" transform="rotate(-0 21.663936 99.178383)">Other specific EC annotations</text>
+   </g>
+   <g id="text_9">
+    <text style="font-size: 8.25px; font-family: 'Arial'; text-anchor: end; fill: #18283b" x="246.55104" y="99.201954" transform="rotate(-0 246.55104 99.201954)">42</text>
+   </g>
+   <g id="text_10">
+    <text style="font-weight: 700; font-size: 8.3px; font-family: 'Arial'; text-anchor: start; fill: #18283b" x="17.278272" y="118.457901" transform="rotate(-0 17.278272 118.457901)">Annotation-discordant</text>
+   </g>
+   <g id="text_11">
+    <text style="font-weight: 700; font-size: 8.3px; font-family: 'Arial'; text-anchor: end; fill: #9d4b2c" x="242.89632" y="118.45782" transform="rotate(-0 242.89632 118.45782)">514 loci  (34.7%)</text>
+   </g>
+   <g id="text_12">
+    <text style="font-weight: 700; font-size: 8.15px; font-family: 'Arial'; text-anchor: start; fill: #18283b" x="12.64896" y="136.459403" transform="rotate(-0 12.64896 136.459403)">Prioritized PEC within partial EC</text>
+   </g>
+   <g id="text_13">
+    <text style="font-size: 8.15px; font-family: 'Arial'; text-anchor: start; fill: #18283b" x="12.64896" y="147.584187" transform="rotate(-0 12.64896 147.584187)">468 loci  ·  75 exact full-length proteins</text>
+   </g>
+   <g id="text_14">
+    <text style="font-weight: 700; font-size: 9.1px; font-family: 'Arial'; text-anchor: start; fill: #18283b" x="12.64896" y="168.877068" transform="rotate(-0 12.64896 168.877068)">Intersection by CDS locus</text>
+   </g>
+   <g id="text_15">
+    <text style="font-weight: 700; font-size: 7.8px; font-family: 'Arial'; fill: #45596d" transform="translate(136.192987 182.035701)">Historical</text>
+    <text style="font-weight: 700; font-size: 7.8px; font-family: 'Arial'; fill: #45596d" transform="translate(141.389737 190.525056)">screen</text>
+   </g>
+   <g id="text_16">
+    <text style="font-weight: 700; font-size: 7.8px; font-family: 'Arial'; text-anchor: middle; fill: #45596d" x="190.512" y="186.280379" transform="rotate(-0 190.512 186.280379)">SA1</text>
+   </g>
+   <g id="text_17">
+    <text style="font-weight: 700; font-size: 7.8px; font-family: 'Arial'; text-anchor: end; fill: #45596d" x="245.3328" y="186.280379" transform="rotate(-0 245.3328 186.280379)">Loci</text>
+   </g>
+   <g id="text_18">
+    <text style="font-size: 8.2px; font-family: 'Arial'; text-anchor: start; fill: #18283b" x="16.30368" y="207.731526" transform="rotate(-0 16.30368 207.731526)">Historical screen only</text>
+   </g>
+   <g id="text_19">
+    <text style="font-size: 8px; font-family: 'Arial'; text-anchor: middle; fill: #267c75" x="153.9648" y="207.679848" transform="rotate(-0 153.9648 207.679848)">●</text>
+   </g>
+   <g id="text_20">
+    <text style="font-size: 8px; font-family: 'Arial'; text-anchor: middle; fill: #45596d" x="190.512" y="207.679848" transform="rotate(-0 190.512 207.679848)">–</text>
+   </g>
+   <g id="text_21">
+    <text style="font-size: 8.6px; font-family: 'Arial'; text-anchor: end; fill: #18283b" x="245.3328" y="207.835122" transform="rotate(-0 245.3328 207.835122)">571</text>
+   </g>
+   <g id="text_22">
+    <text style="font-weight: 700; font-size: 8.2px; font-family: 'Arial'; text-anchor: start; fill: #18283b" x="16.30368" y="223.667222" transform="rotate(-0 16.30368 223.667222)">Shared loci</text>
+   </g>
+   <g id="text_23">
+    <text style="font-size: 8px; font-family: 'Arial'; text-anchor: middle; fill: #267c75" x="153.9648" y="223.615464" transform="rotate(-0 153.9648 223.615464)">●</text>
+   </g>
+   <g id="text_24">
+    <text style="font-size: 8px; font-family: 'Arial'; text-anchor: middle; fill: #267c75" x="190.512" y="223.615464" transform="rotate(-0 190.512 223.615464)">●</text>
+   </g>
+   <g id="text_25">
+    <text style="font-weight: 700; font-size: 8.6px; font-family: 'Arial'; text-anchor: end; fill: #18283b" x="245.3328" y="223.770738" transform="rotate(-0 245.3328 223.770738)">912</text>
+   </g>
+   <g id="text_26">
+    <text style="font-size: 8.2px; font-family: 'Arial'; text-anchor: start; fill: #18283b" x="16.30368" y="239.602758" transform="rotate(-0 16.30368 239.602758)">SA1 only</text>
+   </g>
+   <g id="text_27">
+    <text style="font-size: 8px; font-family: 'Arial'; text-anchor: middle; fill: #45596d" x="153.9648" y="239.55108" transform="rotate(-0 153.9648 239.55108)">–</text>
+   </g>
+   <g id="text_28">
+    <text style="font-size: 8px; font-family: 'Arial'; text-anchor: middle; fill: #267c75" x="190.512" y="239.55108" transform="rotate(-0 190.512 239.55108)">●</text>
+   </g>
+   <g id="text_29">
+    <text style="font-size: 8.6px; font-family: 'Arial'; text-anchor: end; fill: #18283b" x="245.3328" y="239.706354" transform="rotate(-0 245.3328 239.706354)">910</text>
+   </g>
+   <g id="text_30">
+    <text style="font-size: 7.75px; font-family: 'Arial'; text-anchor: start; fill: #18283b" x="13.8672" y="260.834095" transform="rotate(-0 13.8672 260.834095)">450 D330 + 462 ALT332 loci in the intersection.</text>
+   </g>
+   <g id="text_31">
+    <text style="font-weight: 700; font-size: 7.85px; font-family: 'Arial'; text-anchor: start; fill: #18283b" x="13.8672" y="275.893574" transform="rotate(-0 13.8672 275.893574)">0 of 514 discordant loci are in SA1.</text>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="p142774c882">
+   <rect x="7.776" y="6.264" width="243.648" height="300.672"/>
+  </clipPath>
+ </defs>
+</svg>

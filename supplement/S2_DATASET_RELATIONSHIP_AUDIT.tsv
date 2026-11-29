@@ -1,0 +1,11 @@
+relationship	left_universe	right_universe	derived_count	verification_basis	figure_scope
+represents	SA1	frozen collection	466	Distinct nonempty genome IDs; genome census join	A
+subset	historical discordant	historical screen	514	Stable locus IDs; nested archived flags	B
+subset	partial EC within discordance	historical discordant	472	Original EC field and flag	B
+subset	prioritized KJS	partial EC within discordance	468	Resolver priority flag; sequence count deduplicated by exact hash	B
+intersection	historical screen	SA1	912	Exact stable locus intersection; D330 and ALT332 only	B
+difference	historical screen	SA1	571	Exact stable locus difference; historical outside all SA1 archived row	B
+difference	SA1	historical screen	910	Exact stable locus difference; L309 and L320 archived rows	B
+intersection	historical discordant	SA1	0	Exact stable locus intersection	B
+separate evidence universe	focal residue census	frozen collection	155 proteins / 1380 loci	CENSUS/SEQUENCE_PROVENANCE.tsv plus U09	omitted
+separate evidence universe	integrated structural panel	predicted model ranks	13 proteins / 65 ranks	EXT integrated unique IDs + 40 EXT ranks and 25 SIDE ranks; U11	omitted

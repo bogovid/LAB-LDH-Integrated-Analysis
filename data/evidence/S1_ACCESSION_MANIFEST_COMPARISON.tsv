@@ -1,0 +1,2 @@
+augmentation	august_path	november_snapshot_path	comparison_fields	august_records	november_records	august_unique	november_unique	shared	accession_discrepancies	complete_manifest_record_discrepancies	identical_order
+November metadata projected to complete August accession-manifest schema	archive://75e576309fdd298b/refseq_accession_manifest.csv	archive://4fafed27d64a35b0/genome_metadata.csv	Genome_ID;Species_current;Genus;Accession;Study_group	507	507	507	507	507	0	0	YES

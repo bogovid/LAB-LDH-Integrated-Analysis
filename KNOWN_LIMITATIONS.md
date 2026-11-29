@@ -1,0 +1,3 @@
+# Known limitations
+
+The source collection is strongly weighted to *L. plantarum*. Historical acquisition is documented at campaign level. The earliest screen command, version and database association, complete original SA1 admission thresholds, and contemporaneous annotation and remote alignment database snapshots remain unavailable. The staged ledgers support reproducing the reported summaries. A complete upstream rerun requires original local archives and access to external resources where authorized. Score ranking does not establish activity or orthology. Predicted rank observations remain correlated and local geometry does not establish rotamer or ligand accuracy. The release and its rights review await author approval.

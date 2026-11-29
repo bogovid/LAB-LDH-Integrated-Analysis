@@ -1,0 +1,5 @@
+file	columns	meaning
+S2_LOCUS_ANNOTATION_AUDIT.tsv	strain, original_EC, original_product, original_gene, historic_raw_HSP_line, annotation_source_tsv, SA1_original_FAA, SA1_original_FFN	Public right-scope omission; original preserved locally
+S2_SA1_MEMBERSHIP.tsv	species_inherited, source_record, inherited_definitions, inherited_identifiers, registry_snapshot, domain_evidence, split_region_keys, repeat_review, original_FAA, original_FFN, original_source_audit_status_inherited, historical_phase2a_haplotype, historical_phase2a_selection, historical_phase2a_reason, original_contig, original_start, original_end, original_strand	Public right-scope omission; original preserved locally
+S6_FUNCTIONAL_RESIDUE_CENSUS.tsv	reason, species_JSON	Public right-scope omission; original preserved locally
+S7_INTEGRATED_13_PROTEIN_SUMMARY.tsv	local_pLDDT_JSON	Public right-scope omission; original preserved locally

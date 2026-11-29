@@ -1,0 +1,505 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="511.2pt" height="408.96pt" viewBox="0 0 511.2 408.96" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib Figure 3 v001</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 408.96 
+L 511.2 408.96 
+L 511.2 0 
+L 0 0 
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 257.982192 84.102624 
+L 484.290432 84.102624 
+L 484.290432 79.918963 
+L 257.982192 79.918963 
+z
+" clip-path="url(#pc836ebbda8)" style="fill: #24658b"/>
+   </g>
+   <g id="patch_3">
+    <path d="M 257.982192 109.014422 
+L 481.272989 109.014422 
+L 481.272989 104.830762 
+L 257.982192 104.830762 
+z
+" clip-path="url(#pc836ebbda8)" style="fill: #24658b"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 481.272989 109.014422 
+L 484.290432 109.014422 
+L 484.290432 104.830762 
+L 481.272989 104.830762 
+z
+" clip-path="url(#pc836ebbda8)" style="fill: #a4552a"/>
+   </g>
+   <g id="patch_5">
+    <path d="M 257.982192 133.926221 
+L 306.261283 133.926221 
+L 306.261283 129.74256 
+L 257.982192 129.74256 
+z
+" clip-path="url(#pc836ebbda8)" style="fill: #24658b"/>
+   </g>
+   <g id="patch_6">
+    <path d="M 306.261283 133.926221 
+L 472.220659 133.926221 
+L 472.220659 129.74256 
+L 306.261283 129.74256 
+z
+" clip-path="url(#pc836ebbda8)" style="fill: #a4552a"/>
+   </g>
+   <g id="patch_7">
+    <path d="M 472.220659 133.926221 
+L 484.290432 133.926221 
+L 484.290432 129.74256 
+L 472.220659 129.74256 
+z
+" clip-path="url(#pc836ebbda8)" style="fill: url(#h329b1649b5)"/>
+   </g>
+   <g id="patch_8">
+    <path d="M 257.982192 158.838019 
+L 448.081114 158.838019 
+L 448.081114 154.654358 
+L 257.982192 154.654358 
+z
+" clip-path="url(#pc836ebbda8)" style="fill: #24658b"/>
+   </g>
+   <g id="patch_9">
+    <path d="M 448.081114 158.838019 
+L 484.290432 158.838019 
+L 484.290432 154.654358 
+L 448.081114 154.654358 
+z
+" clip-path="url(#pc836ebbda8)" style="fill: #a4552a"/>
+   </g>
+   <g id="line2d_1">
+    <path d="M 24.527376 42.836515 
+L 486.672624 42.836515 
+" clip-path="url(#pc836ebbda8)" style="fill: none; stroke: #d9e2e9; stroke-width: 0.65; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_2">
+    <path d="M 24.527376 163.402013 
+L 486.672624 163.402013 
+" clip-path="url(#pc836ebbda8)" style="fill: none; stroke: #d9e2e9; stroke-width: 0.65; stroke-linecap: square"/>
+   </g>
+   <g id="text_1">
+    <text style="font-weight: 700; font-size: 13px; font-family: 'Arial'; text-anchor: start; fill: #18283b" x="24.527376" y="18.246312" transform="rotate(-0 24.527376 18.246312)">A</text>
+   </g>
+   <g id="text_2">
+    <text style="font-weight: 700; font-size: 10.4px; font-family: 'Arial'; text-anchor: start; fill: #18283b" x="49.778611" y="17.573359" transform="rotate(-0 49.778611 17.573359)">Nearest SA1 cohort depends on the ranking rule</text>
+   </g>
+   <g id="text_3">
+    <text style="font-size: 8.2px; font-family: 'Arial'; text-anchor: start; fill: #45596d" x="24.527376" y="36.020765" transform="rotate(-0 24.527376 36.020765)">75 exact PEC queries  ·  6,000 focused pairs  ·  13,041 pairs in the broader archive</text>
+   </g>
+   <g id="text_4">
+    <text style="font-weight: 700; font-size: 8.1px; font-family: 'Arial'; text-anchor: start; fill: #45596d" x="24.527376" y="57.48361" transform="rotate(-0 24.527376 57.48361)">Ranking metric</text>
+   </g>
+   <g id="text_5">
+    <text style="font-weight: 700; font-size: 8.1px; font-family: 'Arial'; text-anchor: start; fill: #45596d" x="191.280816" y="57.48361" transform="rotate(-0 191.280816 57.48361)">Coverage filter</text>
+   </g>
+   <g id="text_6">
+    <text style="font-weight: 700; font-size: 7.85px; font-family: 'Arial'; text-anchor: middle; fill: #24658b" x="287.044934" y="57.418992" transform="rotate(-0 287.044934 57.418992)">D330</text>
+   </g>
+   <g id="text_7">
+    <text style="font-weight: 700; font-size: 7.85px; font-family: 'Arial'; text-anchor: middle; fill: #a4552a" x="336.594528" y="57.418992" transform="rotate(-0 336.594528 57.418992)">ALT332</text>
+   </g>
+   <g id="text_8">
+    <text style="font-weight: 700; font-size: 7.85px; font-family: 'Arial'; text-anchor: middle; fill: #627082" x="388.526314" y="57.418992" transform="rotate(-0 388.526314 57.418992)">Tie</text>
+   </g>
+   <g id="text_9">
+    <text style="font-weight: 700; font-size: 7.85px; font-family: 'Arial'; fill: #45596d" transform="translate(430.142926 53.147028)">No eligible</text>
+    <text style="font-weight: 700; font-size: 7.85px; font-family: 'Arial'; fill: #45596d" transform="translate(438.427129 61.690956)">match</text>
+   </g>
+   <g id="text_10">
+    <text style="font-weight: 700; font-size: 8.1px; font-family: 'Arial'; text-anchor: start; fill: #18283b" x="24.527376" y="75.549418" transform="rotate(-0 24.527376 75.549418)">Global sequence identity</text>
+   </g>
+   <g id="text_11">
+    <text style="font-size: 8px; font-family: 'Arial'; text-anchor: start; fill: #18283b" x="191.280816" y="75.523618" transform="rotate(-0 191.280816 75.523618)">None</text>
+   </g>
+   <g id="text_12">
+    <text style="font-weight: 700; font-size: 8.4px; font-family: 'Arial'; text-anchor: middle; fill: #18283b" x="287.044934" y="75.627134" transform="rotate(-0 287.044934 75.627134)">75</text>
+   </g>
+   <g id="text_13">
+    <text style="font-size: 8.4px; font-family: 'Arial'; text-anchor: middle; fill: #45596d" x="336.594528" y="75.627134" transform="rotate(-0 336.594528 75.627134)">0</text>
+   </g>
+   <g id="text_14">
+    <text style="font-size: 8.4px; font-family: 'Arial'; text-anchor: middle; fill: #45596d" x="388.526314" y="75.627134" transform="rotate(-0 388.526314 75.627134)">0</text>
+   </g>
+   <g id="text_15">
+    <text style="font-size: 8.4px; font-family: 'Arial'; text-anchor: middle; fill: #45596d" x="449.986867" y="75.627134" transform="rotate(-0 449.986867 75.627134)">0</text>
+   </g>
+   <g id="text_16">
+    <text style="font-weight: 700; font-size: 8.1px; font-family: 'Arial'; text-anchor: start; fill: #18283b" x="24.527376" y="100.461216" transform="rotate(-0 24.527376 100.461216)">Normalized global score</text>
+   </g>
+   <g id="text_17">
+    <text style="font-size: 8px; font-family: 'Arial'; text-anchor: start; fill: #18283b" x="191.280816" y="100.435416" transform="rotate(-0 191.280816 100.435416)">None</text>
+   </g>
+   <g id="text_18">
+    <text style="font-weight: 700; font-size: 8.4px; font-family: 'Arial'; text-anchor: middle; fill: #18283b" x="287.044934" y="100.538932" transform="rotate(-0 287.044934 100.538932)">74</text>
+   </g>
+   <g id="text_19">
+    <text style="font-weight: 700; font-size: 8.4px; font-family: 'Arial'; text-anchor: middle; fill: #18283b" x="336.594528" y="100.538932" transform="rotate(-0 336.594528 100.538932)">1</text>
+   </g>
+   <g id="text_20">
+    <text style="font-size: 8.4px; font-family: 'Arial'; text-anchor: middle; fill: #45596d" x="388.526314" y="100.538932" transform="rotate(-0 388.526314 100.538932)">0</text>
+   </g>
+   <g id="text_21">
+    <text style="font-size: 8.4px; font-family: 'Arial'; text-anchor: middle; fill: #45596d" x="449.986867" y="100.538932" transform="rotate(-0 449.986867 100.538932)">0</text>
+   </g>
+   <g id="text_22">
+    <text style="font-weight: 700; font-size: 8.1px; font-family: 'Arial'; text-anchor: start; fill: #18283b" x="24.527376" y="125.373094" transform="rotate(-0 24.527376 125.373094)">Local BLASTP bit score</text>
+   </g>
+   <g id="text_23">
+    <text style="font-size: 8px; font-family: 'Arial'; text-anchor: start; fill: #18283b" x="191.280816" y="125.347215" transform="rotate(-0 191.280816 125.347215)">≥70% each</text>
+   </g>
+   <g id="text_24">
+    <text style="font-weight: 700; font-size: 8.4px; font-family: 'Arial'; text-anchor: middle; fill: #18283b" x="287.044934" y="125.450731" transform="rotate(-0 287.044934 125.450731)">16</text>
+   </g>
+   <g id="text_25">
+    <text style="font-weight: 700; font-size: 8.4px; font-family: 'Arial'; text-anchor: middle; fill: #18283b" x="336.594528" y="125.450731" transform="rotate(-0 336.594528 125.450731)">55</text>
+   </g>
+   <g id="text_26">
+    <text style="font-weight: 700; font-size: 8.4px; font-family: 'Arial'; text-anchor: middle; fill: #18283b" x="388.526314" y="125.450731" transform="rotate(-0 388.526314 125.450731)">4</text>
+   </g>
+   <g id="text_27">
+    <text style="font-size: 8.4px; font-family: 'Arial'; text-anchor: middle; fill: #45596d" x="449.986867" y="125.450731" transform="rotate(-0 449.986867 125.450731)">0</text>
+   </g>
+   <g id="text_28">
+    <text style="font-weight: 700; font-size: 8.1px; font-family: 'Arial'; text-anchor: start; fill: #18283b" x="24.527376" y="150.284813" transform="rotate(-0 24.527376 150.284813)">Coverage-weighted local score</text>
+   </g>
+   <g id="text_29">
+    <text style="font-size: 8px; font-family: 'Arial'; text-anchor: start; fill: #18283b" x="191.280816" y="150.259013" transform="rotate(-0 191.280816 150.259013)">≥70% each</text>
+   </g>
+   <g id="text_30">
+    <text style="font-weight: 700; font-size: 8.4px; font-family: 'Arial'; text-anchor: middle; fill: #18283b" x="287.044934" y="150.362529" transform="rotate(-0 287.044934 150.362529)">63</text>
+   </g>
+   <g id="text_31">
+    <text style="font-weight: 700; font-size: 8.4px; font-family: 'Arial'; text-anchor: middle; fill: #18283b" x="336.594528" y="150.362529" transform="rotate(-0 336.594528 150.362529)">12</text>
+   </g>
+   <g id="text_32">
+    <text style="font-size: 8.4px; font-family: 'Arial'; text-anchor: middle; fill: #45596d" x="388.526314" y="150.362529" transform="rotate(-0 388.526314 150.362529)">0</text>
+   </g>
+   <g id="text_33">
+    <text style="font-size: 8.4px; font-family: 'Arial'; text-anchor: middle; fill: #45596d" x="449.986867" y="150.362529" transform="rotate(-0 449.986867 150.362529)">0</text>
+   </g>
+   <g id="text_34">
+    <text style="font-size: 8.05px; font-family: 'Arial'; text-anchor: start; fill: #45596d" x="24.527376" y="177.275503" transform="rotate(-0 24.527376 177.275503)">Local bit score at ≥80% coverage per endpoint: 58/75 queries have no eligible match.</text>
+   </g>
+  </g>
+  <g id="axes_2">
+   <g id="patch_10">
+    <path d="M 24.527376 284.493024 
+L 486.672624 284.493024 
+L 486.672624 270.040378 
+L 24.527376 270.040378 
+z
+" clip-path="url(#pb65ca35958)" style="fill: #f2f6f8"/>
+   </g>
+   <g id="patch_11">
+    <path d="M 24.527376 316.821312 
+L 486.672624 316.821312 
+L 486.672624 302.368666 
+L 24.527376 302.368666 
+z
+" clip-path="url(#pb65ca35958)" style="fill: #f2f6f8"/>
+   </g>
+   <g id="patch_12">
+    <path d="M 24.527376 349.1496 
+L 486.672624 349.1496 
+L 486.672624 334.696954 
+L 24.527376 334.696954 
+z
+" clip-path="url(#pb65ca35958)" style="fill: #f2f6f8"/>
+   </g>
+   <g id="line2d_3">
+    <path d="M 24.527376 243.417082 
+L 486.672624 243.417082 
+" clip-path="url(#pb65ca35958)" style="fill: none; stroke: #d9e2e9; stroke-width: 0.65; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_4">
+    <path d="M 24.527376 268.519046 
+L 486.672624 268.519046 
+" clip-path="url(#pb65ca35958)" style="fill: none; stroke: #d9e2e9; stroke-width: 0.65; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_5">
+    <path d="M 24.527376 365.884243 
+L 486.672624 365.884243 
+" clip-path="url(#pb65ca35958)" style="fill: none; stroke: #d9e2e9; stroke-width: 0.65; stroke-linecap: square"/>
+   </g>
+   <g id="text_35">
+    <text style="font-weight: 700; font-size: 13px; font-family: 'Arial'; text-anchor: start; fill: #18283b" x="24.527376" y="218.636712" transform="rotate(-0 24.527376 218.636712)">B</text>
+   </g>
+   <g id="text_36">
+    <text style="font-weight: 700; font-size: 10.4px; font-family: 'Arial'; text-anchor: start; fill: #18283b" x="49.778611" y="217.963759" transform="rotate(-0 49.778611 217.963759)">Global sequence identity and predicted structural similarity</text>
+   </g>
+   <g id="text_37">
+    <text style="font-size: 8.2px; font-family: 'Arial'; text-anchor: start; fill: #45596d" x="24.527376" y="236.411085" transform="rotate(-0 24.527376 236.411085)">6 archived pairs  ·  top-ranked models  ·  TM-align and US-align agree</text>
+   </g>
+   <g id="text_38">
+    <text style="font-weight: 700; font-size: 7.8px; font-family: 'Arial'; text-anchor: start; fill: #45596d" x="30.244637" y="258.937451" transform="rotate(-0 30.244637 258.937451)">PEC</text>
+   </g>
+   <g id="text_39">
+    <text style="font-weight: 700; font-size: 7.8px; font-family: 'Arial'; text-anchor: start; fill: #45596d" x="100.281082" y="258.937451" transform="rotate(-0 100.281082 258.937451)">SA1</text>
+   </g>
+   <g id="text_40">
+    <text style="font-weight: 700; font-size: 7.8px; font-family: 'Arial'; fill: #45596d" transform="translate(163.425083 254.692697)">Global</text>
+    <text style="font-weight: 700; font-size: 7.8px; font-family: 'Arial'; fill: #45596d" transform="translate(154.544052 263.182052)">identity (%)</text>
+   </g>
+   <g id="text_41">
+    <text style="font-weight: 700; font-size: 7.8px; font-family: 'Arial'; fill: #45596d" transform="translate(222.065594 254.692697)">TM-score</text>
+    <text style="font-weight: 700; font-size: 7.8px; font-family: 'Arial'; fill: #45596d" transform="translate(218.601298 263.182052)">PEC length</text>
+   </g>
+   <g id="text_42">
+    <text style="font-weight: 700; font-size: 7.8px; font-family: 'Arial'; fill: #45596d" transform="translate(279.238202 254.692697)">TM-score</text>
+    <text style="font-weight: 700; font-size: 7.8px; font-family: 'Arial'; fill: #45596d" transform="translate(276.206562 263.182052)">SA1 length</text>
+   </g>
+   <g id="text_43">
+    <text style="font-weight: 700; font-size: 7.8px; font-family: 'Arial'; text-anchor: middle; fill: #45596d" x="351.840557" y="259.445974" transform="rotate(-0 351.840557 259.445974)">RMSD (Å)</text>
+   </g>
+   <g id="text_44">
+    <text style="font-weight: 700; font-size: 7.8px; font-family: 'Arial'; fill: #45596d" transform="translate(384.233145 254.692697)">Aligned</text>
+    <text style="font-weight: 700; font-size: 7.8px; font-family: 'Arial'; fill: #45596d" transform="translate(382.913239 263.182205)">Cα pairs</text>
+   </g>
+   <g id="text_45">
+    <text style="font-weight: 700; font-size: 7.8px; font-family: 'Arial'; fill: #45596d" transform="translate(432.063803 254.692697)">Coverage (%)</text>
+    <text style="font-weight: 700; font-size: 7.8px; font-family: 'Arial'; fill: #45596d" transform="translate(444.19524 263.182205)">PEC / SA1</text>
+   </g>
+   <g id="text_46">
+    <text style="font-weight: 700; font-size: 8.35px; font-family: 'Arial'; text-anchor: start; fill: #18283b" x="30.244637" y="279.427589" transform="rotate(-0 30.244637 279.427589)">V5U004</text>
+   </g>
+   <g id="text_47">
+    <text style="font-weight: 700; font-size: 8.35px; font-family: 'Arial'; text-anchor: start; fill: #24658b" x="100.281082" y="279.427589" transform="rotate(-0 100.281082 279.427589)">D330</text>
+   </g>
+   <g id="text_48">
+    <text style="font-size: 8.2px; font-family: 'Arial'; text-anchor: middle; fill: #18283b" x="175.558349" y="279.388771" transform="rotate(-0 175.558349 279.388771)">29.80</text>
+   </g>
+   <g id="text_49">
+    <text style="font-size: 8.2px; font-family: 'Arial'; text-anchor: middle; fill: #18283b" x="239.401094" y="279.388771" transform="rotate(-0 239.401094 279.388771)">0.83874</text>
+   </g>
+   <g id="text_50">
+    <text style="font-size: 8.2px; font-family: 'Arial'; text-anchor: middle; fill: #18283b" x="296.573702" y="279.388771" transform="rotate(-0 296.573702 279.388771)">0.82472</text>
+   </g>
+   <g id="text_51">
+    <text style="font-size: 8.2px; font-family: 'Arial'; text-anchor: middle; fill: #18283b" x="351.840557" y="279.388771" transform="rotate(-0 351.840557 279.388771)">2.50</text>
+   </g>
+   <g id="text_52">
+    <text style="font-size: 8.2px; font-family: 'Arial'; text-anchor: middle; fill: #18283b" x="398.53152" y="279.388771" transform="rotate(-0 398.53152 279.388771)">305</text>
+   </g>
+   <g id="text_53">
+    <text style="font-size: 8.2px; font-family: 'Arial'; text-anchor: end; fill: #18283b" x="481.90824" y="279.388771" transform="rotate(-0 481.90824 279.388771)">94.1 / 92.4</text>
+   </g>
+   <g id="text_54">
+    <text style="font-weight: 700; font-size: 8.35px; font-family: 'Arial'; text-anchor: start; fill: #18283b" x="30.244637" y="295.591733" transform="rotate(-0 30.244637 295.591733)">V5U004</text>
+   </g>
+   <g id="text_55">
+    <text style="font-weight: 700; font-size: 8.35px; font-family: 'Arial'; text-anchor: start; fill: #a4552a" x="100.281082" y="295.591733" transform="rotate(-0 100.281082 295.591733)">ALT332</text>
+   </g>
+   <g id="text_56">
+    <text style="font-size: 8.2px; font-family: 'Arial'; text-anchor: middle; fill: #18283b" x="175.558349" y="295.552915" transform="rotate(-0 175.558349 295.552915)">25.65</text>
+   </g>
+   <g id="text_57">
+    <text style="font-size: 8.2px; font-family: 'Arial'; text-anchor: middle; fill: #18283b" x="239.401094" y="295.552915" transform="rotate(-0 239.401094 295.552915)">0.81037</text>
+   </g>
+   <g id="text_58">
+    <text style="font-size: 8.2px; font-family: 'Arial'; text-anchor: middle; fill: #18283b" x="296.573702" y="295.552915" transform="rotate(-0 296.573702 295.552915)">0.79297</text>
+   </g>
+   <g id="text_59">
+    <text style="font-size: 8.2px; font-family: 'Arial'; text-anchor: middle; fill: #18283b" x="351.840557" y="295.552915" transform="rotate(-0 351.840557 295.552915)">2.96</text>
+   </g>
+   <g id="text_60">
+    <text style="font-size: 8.2px; font-family: 'Arial'; text-anchor: middle; fill: #18283b" x="398.53152" y="295.552915" transform="rotate(-0 398.53152 295.552915)">307</text>
+   </g>
+   <g id="text_61">
+    <text style="font-size: 8.2px; font-family: 'Arial'; text-anchor: end; fill: #18283b" x="481.90824" y="295.552915" transform="rotate(-0 481.90824 295.552915)">94.8 / 92.5</text>
+   </g>
+   <g id="text_62">
+    <text style="font-weight: 700; font-size: 8.35px; font-family: 'Arial'; text-anchor: start; fill: #18283b" x="30.244637" y="311.755877" transform="rotate(-0 30.244637 311.755877)">V5U052</text>
+   </g>
+   <g id="text_63">
+    <text style="font-weight: 700; font-size: 8.35px; font-family: 'Arial'; text-anchor: start; fill: #24658b" x="100.281082" y="311.755877" transform="rotate(-0 100.281082 311.755877)">D330</text>
+   </g>
+   <g id="text_64">
+    <text style="font-size: 8.2px; font-family: 'Arial'; text-anchor: middle; fill: #18283b" x="175.558349" y="311.717059" transform="rotate(-0 175.558349 311.717059)">30.43</text>
+   </g>
+   <g id="text_65">
+    <text style="font-size: 8.2px; font-family: 'Arial'; text-anchor: middle; fill: #18283b" x="239.401094" y="311.717059" transform="rotate(-0 239.401094 311.717059)">0.83592</text>
+   </g>
+   <g id="text_66">
+    <text style="font-size: 8.2px; font-family: 'Arial'; text-anchor: middle; fill: #18283b" x="296.573702" y="311.717059" transform="rotate(-0 296.573702 311.717059)">0.81286</text>
+   </g>
+   <g id="text_67">
+    <text style="font-size: 8.2px; font-family: 'Arial'; text-anchor: middle; fill: #18283b" x="351.840557" y="311.717059" transform="rotate(-0 351.840557 311.717059)">2.63</text>
+   </g>
+   <g id="text_68">
+    <text style="font-size: 8.2px; font-family: 'Arial'; text-anchor: middle; fill: #18283b" x="398.53152" y="311.717059" transform="rotate(-0 398.53152 311.717059)">304</text>
+   </g>
+   <g id="text_69">
+    <text style="font-size: 8.2px; font-family: 'Arial'; text-anchor: end; fill: #18283b" x="481.90824" y="311.717059" transform="rotate(-0 481.90824 311.717059)">95.0 / 92.1</text>
+   </g>
+   <g id="text_70">
+    <text style="font-weight: 700; font-size: 8.35px; font-family: 'Arial'; text-anchor: start; fill: #18283b" x="30.244637" y="327.920021" transform="rotate(-0 30.244637 327.920021)">V5U052</text>
+   </g>
+   <g id="text_71">
+    <text style="font-weight: 700; font-size: 8.35px; font-family: 'Arial'; text-anchor: start; fill: #a4552a" x="100.281082" y="327.920021" transform="rotate(-0 100.281082 327.920021)">ALT332</text>
+   </g>
+   <g id="text_72">
+    <text style="font-size: 8.2px; font-family: 'Arial'; text-anchor: middle; fill: #18283b" x="175.558349" y="327.881203" transform="rotate(-0 175.558349 327.881203)">28.53</text>
+   </g>
+   <g id="text_73">
+    <text style="font-size: 8.2px; font-family: 'Arial'; text-anchor: middle; fill: #18283b" x="239.401094" y="327.881203" transform="rotate(-0 239.401094 327.881203)">0.80706</text>
+   </g>
+   <g id="text_74">
+    <text style="font-size: 8.2px; font-family: 'Arial'; text-anchor: middle; fill: #18283b" x="296.573702" y="327.881203" transform="rotate(-0 296.573702 327.881203)">0.78100</text>
+   </g>
+   <g id="text_75">
+    <text style="font-size: 8.2px; font-family: 'Arial'; text-anchor: middle; fill: #18283b" x="351.840557" y="327.881203" transform="rotate(-0 351.840557 327.881203)">2.92</text>
+   </g>
+   <g id="text_76">
+    <text style="font-size: 8.2px; font-family: 'Arial'; text-anchor: middle; fill: #18283b" x="398.53152" y="327.881203" transform="rotate(-0 398.53152 327.881203)">301</text>
+   </g>
+   <g id="text_77">
+    <text style="font-size: 8.2px; font-family: 'Arial'; text-anchor: end; fill: #18283b" x="481.90824" y="327.881203" transform="rotate(-0 481.90824 327.881203)">94.1 / 90.7</text>
+   </g>
+   <g id="text_78">
+    <text style="font-weight: 700; font-size: 8.35px; font-family: 'Arial'; text-anchor: start; fill: #18283b" x="30.244637" y="344.084165" transform="rotate(-0 30.244637 344.084165)">V5U029</text>
+   </g>
+   <g id="text_79">
+    <text style="font-weight: 700; font-size: 8.35px; font-family: 'Arial'; text-anchor: start; fill: #24658b" x="100.281082" y="344.084165" transform="rotate(-0 100.281082 344.084165)">D330</text>
+   </g>
+   <g id="text_80">
+    <text style="font-size: 8.2px; font-family: 'Arial'; text-anchor: middle; fill: #18283b" x="175.558349" y="344.045347" transform="rotate(-0 175.558349 344.045347)">29.63</text>
+   </g>
+   <g id="text_81">
+    <text style="font-size: 8.2px; font-family: 'Arial'; text-anchor: middle; fill: #18283b" x="239.401094" y="344.045347" transform="rotate(-0 239.401094 344.045347)">0.82475</text>
+   </g>
+   <g id="text_82">
+    <text style="font-size: 8.2px; font-family: 'Arial'; text-anchor: middle; fill: #18283b" x="296.573702" y="344.045347" transform="rotate(-0 296.573702 344.045347)">0.82248</text>
+   </g>
+   <g id="text_83">
+    <text style="font-size: 8.2px; font-family: 'Arial'; text-anchor: middle; fill: #18283b" x="351.840557" y="344.045347" transform="rotate(-0 351.840557 344.045347)">2.69</text>
+   </g>
+   <g id="text_84">
+    <text style="font-size: 8.2px; font-family: 'Arial'; text-anchor: middle; fill: #18283b" x="398.53152" y="344.045347" transform="rotate(-0 398.53152 344.045347)">309</text>
+   </g>
+   <g id="text_85">
+    <text style="font-size: 8.2px; font-family: 'Arial'; text-anchor: end; fill: #18283b" x="481.90824" y="344.045347" transform="rotate(-0 481.90824 344.045347)">93.9 / 93.6</text>
+   </g>
+   <g id="text_86">
+    <text style="font-weight: 700; font-size: 8.35px; font-family: 'Arial'; text-anchor: start; fill: #18283b" x="30.244637" y="360.248309" transform="rotate(-0 30.244637 360.248309)">V5U029</text>
+   </g>
+   <g id="text_87">
+    <text style="font-weight: 700; font-size: 8.35px; font-family: 'Arial'; text-anchor: start; fill: #a4552a" x="100.281082" y="360.248309" transform="rotate(-0 100.281082 360.248309)">ALT332</text>
+   </g>
+   <g id="text_88">
+    <text style="font-size: 8.2px; font-family: 'Arial'; text-anchor: middle; fill: #18283b" x="175.558349" y="360.209491" transform="rotate(-0 175.558349 360.209491)">27.84</text>
+   </g>
+   <g id="text_89">
+    <text style="font-size: 8.2px; font-family: 'Arial'; text-anchor: middle; fill: #18283b" x="239.401094" y="360.209491" transform="rotate(-0 239.401094 360.209491)">0.79973</text>
+   </g>
+   <g id="text_90">
+    <text style="font-size: 8.2px; font-family: 'Arial'; text-anchor: middle; fill: #18283b" x="296.573702" y="360.209491" transform="rotate(-0 296.573702 360.209491)">0.79328</text>
+   </g>
+   <g id="text_91">
+    <text style="font-size: 8.2px; font-family: 'Arial'; text-anchor: middle; fill: #18283b" x="351.840557" y="360.209491" transform="rotate(-0 351.840557 360.209491)">2.91</text>
+   </g>
+   <g id="text_92">
+    <text style="font-size: 8.2px; font-family: 'Arial'; text-anchor: middle; fill: #18283b" x="398.53152" y="360.209491" transform="rotate(-0 398.53152 360.209491)">306</text>
+   </g>
+   <g id="text_93">
+    <text style="font-size: 8.2px; font-family: 'Arial'; text-anchor: end; fill: #18283b" x="481.90824" y="360.209491" transform="rotate(-0 481.90824 360.209491)">93.0 / 92.2</text>
+   </g>
+   <g id="text_94">
+    <text style="font-size: 7.85px; font-family: 'Arial'; text-anchor: start; fill: #45596d" x="24.527376" y="378.184646" transform="rotate(-0 24.527376 378.184646)">Global identity uses all sequence-alignment columns. Structural coverage uses each model length.</text>
+   </g>
+  </g>
+  <g id="line2d_6">
+   <path d="M 24.5376 201.20832 
+L 486.6624 201.20832 
+" style="fill: none; stroke: #d9e2e9; stroke-width: 0.75; stroke-linecap: square"/>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="pc836ebbda8">
+   <rect x="17.3808" y="6.1344" width="476.4384" height="190.1664"/>
+  </clipPath>
+  <clipPath id="pb65ca35958">
+   <rect x="17.3808" y="206.5248" width="476.4384" height="190.1664"/>
+  </clipPath>
+ </defs>
+ <defs>
+  <pattern id="h329b1649b5" patternUnits="userSpaceOnUse" x="0" y="0" width="72" height="72">
+   <rect x="0" y="0" width="73" height="73" fill="#627082"/>
+   <path d="M -36 36 
+L 36 -36 
+M -33 39 
+L 39 -33 
+M -30 42 
+L 42 -30 
+M -27 45 
+L 45 -27 
+M -24 48 
+L 48 -24 
+M -21 51 
+L 51 -21 
+M -18 54 
+L 54 -18 
+M -15 57 
+L 57 -15 
+M -12 60 
+L 60 -12 
+M -9 63 
+L 63 -9 
+M -6 66 
+L 66 -6 
+M -3 69 
+L 69 -3 
+M 0 72 
+L 72 0 
+M 3 75 
+L 75 3 
+M 6 78 
+L 78 6 
+M 9 81 
+L 81 9 
+M 12 84 
+L 84 12 
+M 15 87 
+L 87 15 
+M 18 90 
+L 90 18 
+M 21 93 
+L 93 21 
+M 24 96 
+L 96 24 
+M 27 99 
+L 99 27 
+M 30 102 
+L 102 30 
+M 33 105 
+L 105 33 
+M 36 108 
+L 108 36 
+" style="fill: #ffffff; stroke: #ffffff; stroke-width: 1.0; stroke-linecap: butt; stroke-linejoin: miter"/>
+  </pattern>
+ </defs>
+</svg>

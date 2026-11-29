@@ -1,0 +1,83 @@
+cohort	stratum	unit	joint_pattern	count	complete	total	incomplete	fraction_of_complete	fraction_of_all
+PEC	ALL	UNIQUE_SEQUENCE	R-E-H-G	1	72	75	3	0.01388889	0.01333333
+PEC	ALL	UNIQUE_SEQUENCE	R-E-H-V	71	72	75	3	0.98611111	0.94666667
+PEC	ALL	SOURCE_LOCUS	R-E-H-G	1	465	468	3	0.00215054	0.00213675
+PEC	ALL	SOURCE_LOCUS	R-E-H-V	464	465	468	3	0.99784946	0.99145299
+PEC	Lactiplantibacillus plantarum	UNIQUE_SEQUENCE	R-E-H-V	46	46	46	0	1.0	1.0
+PEC	Lactiplantibacillus plantarum	SOURCE_LOCUS	R-E-H-V	411	411	411	0	1.0	1.0
+PEC	OUTSIDE_L_PLANTARUM	UNIQUE_SEQUENCE	R-E-H-G	1	28	31	3	0.03571429	0.03225806
+PEC	OUTSIDE_L_PLANTARUM	UNIQUE_SEQUENCE	R-E-H-V	27	28	31	3	0.96428571	0.87096774
+PEC	OUTSIDE_L_PLANTARUM	SOURCE_LOCUS	R-E-H-G	1	54	57	3	0.01851852	0.01754386
+PEC	OUTSIDE_L_PLANTARUM	SOURCE_LOCUS	R-E-H-V	53	54	57	3	0.98148148	0.92982456
+PEC	Lactiplantibacillus argentoratensis	UNIQUE_SEQUENCE	R-E-H-V	5	5	5	0	1.0	1.0
+PEC	Lactiplantibacillus argentoratensis	SOURCE_LOCUS	R-E-H-V	16	16	16	0	1.0	1.0
+PEC	Lactiplantibacillus brownii	UNIQUE_SEQUENCE	R-E-H-V	1	1	1	0	1.0	1.0
+PEC	Lactiplantibacillus brownii	SOURCE_LOCUS	R-E-H-V	1	1	1	0	1.0	1.0
+PEC	Lactiplantibacillus carotarum	UNIQUE_SEQUENCE	R-E-H-V	1	1	1	0	1.0	1.0
+PEC	Lactiplantibacillus carotarum	SOURCE_LOCUS	R-E-H-V	1	1	1	0	1.0	1.0
+PEC	Lactiplantibacillus kimchii	UNIQUE_SEQUENCE	R-E-H-V	1	1	1	0	1.0	1.0
+PEC	Lactiplantibacillus kimchii	SOURCE_LOCUS	R-E-H-V	1	1	1	0	1.0	1.0
+PEC	Lactiplantibacillus koreensis	UNIQUE_SEQUENCE	R-E-H-V	1	1	1	0	1.0	1.0
+PEC	Lactiplantibacillus koreensis	SOURCE_LOCUS	R-E-H-V	1	1	1	0	1.0	1.0
+PEC	Lactiplantibacillus paraplantarum	UNIQUE_SEQUENCE	R-E-H-V	5	5	5	0	1.0	1.0
+PEC	Lactiplantibacillus paraplantarum	SOURCE_LOCUS	R-E-H-V	9	9	9	0	1.0	1.0
+PEC	Lactiplantibacillus pentosus	UNIQUE_SEQUENCE	R-E-H-V	9	9	10	1	1.0	0.9
+PEC	Lactiplantibacillus pentosus	SOURCE_LOCUS	R-E-H-V	20	20	21	1	1.0	0.95238095
+PEC	Lactiplantibacillus xiangfangensis	UNIQUE_SEQUENCE	R-E-H-V	1	1	1	0	1.0	1.0
+PEC	Lactiplantibacillus xiangfangensis	SOURCE_LOCUS	R-E-H-V	1	1	1	0	1.0	1.0
+PEC	Lactobacillus brevis	UNIQUE_SEQUENCE	R-E-H-G	1	2	2	0	0.5	0.5
+PEC	Lactobacillus brevis	UNIQUE_SEQUENCE	R-E-H-V	1	2	2	0	0.5	0.5
+PEC	Lactobacillus brevis	SOURCE_LOCUS	R-E-H-G	1	2	2	0	0.5	0.5
+PEC	Lactobacillus brevis	SOURCE_LOCUS	R-E-H-V	1	2	2	0	0.5	0.5
+PEC	Lactobacillus casei	UNIQUE_SEQUENCE		0	0	1	1	NA	0.0
+PEC	Lactobacillus casei	SOURCE_LOCUS		0	0	1	1	NA	0.0
+PEC	Lactobacillus fermentum	UNIQUE_SEQUENCE		0	0	1	1	NA	0.0
+PEC	Lactobacillus fermentum	SOURCE_LOCUS		0	0	1	1	NA	0.0
+PEC	Lactobacillus paracasei	UNIQUE_SEQUENCE	R-E-H-V	1	1	1	0	1.0	1.0
+PEC	Lactobacillus paracasei	SOURCE_LOCUS	R-E-H-V	1	1	1	0	1.0	1.0
+PEC	Lactobacillus rhamnosus	UNIQUE_SEQUENCE	R-E-H-V	1	1	1	0	1.0	1.0
+PEC	Lactobacillus rhamnosus	SOURCE_LOCUS	R-E-H-V	1	1	1	0	1.0	1.0
+D330	ALL	UNIQUE_SEQUENCE	R-E-H-Y	67	67	67	0	1.0	1.0
+D330	ALL	SOURCE_LOCUS	R-E-H-Y	450	450	450	0	1.0	1.0
+D330	Lactiplantibacillus plantarum	UNIQUE_SEQUENCE	R-E-H-Y	40	40	40	0	1.0	1.0
+D330	Lactiplantibacillus plantarum	SOURCE_LOCUS	R-E-H-Y	399	399	399	0	1.0	1.0
+D330	OUTSIDE_L_PLANTARUM	UNIQUE_SEQUENCE	R-E-H-Y	28	28	28	0	1.0	1.0
+D330	OUTSIDE_L_PLANTARUM	SOURCE_LOCUS	R-E-H-Y	51	51	51	0	1.0	1.0
+D330	Lactiplantibacillus argentoratensis	UNIQUE_SEQUENCE	R-E-H-Y	5	5	5	0	1.0	1.0
+D330	Lactiplantibacillus argentoratensis	SOURCE_LOCUS	R-E-H-Y	16	16	16	0	1.0	1.0
+D330	Lactiplantibacillus brownii	UNIQUE_SEQUENCE	R-E-H-Y	1	1	1	0	1.0	1.0
+D330	Lactiplantibacillus brownii	SOURCE_LOCUS	R-E-H-Y	1	1	1	0	1.0	1.0
+D330	Lactiplantibacillus carotarum	UNIQUE_SEQUENCE	R-E-H-Y	1	1	1	0	1.0	1.0
+D330	Lactiplantibacillus carotarum	SOURCE_LOCUS	R-E-H-Y	1	1	1	0	1.0	1.0
+D330	Lactiplantibacillus kimchii	UNIQUE_SEQUENCE	R-E-H-Y	1	1	1	0	1.0	1.0
+D330	Lactiplantibacillus kimchii	SOURCE_LOCUS	R-E-H-Y	1	1	1	0	1.0	1.0
+D330	Lactiplantibacillus koreensis	UNIQUE_SEQUENCE	R-E-H-Y	1	1	1	0	1.0	1.0
+D330	Lactiplantibacillus koreensis	SOURCE_LOCUS	R-E-H-Y	1	1	1	0	1.0	1.0
+D330	Lactiplantibacillus paraplantarum	UNIQUE_SEQUENCE	R-E-H-Y	4	4	4	0	1.0	1.0
+D330	Lactiplantibacillus paraplantarum	SOURCE_LOCUS	R-E-H-Y	9	9	9	0	1.0	1.0
+D330	Lactiplantibacillus pentosus	UNIQUE_SEQUENCE	R-E-H-Y	14	14	14	0	1.0	1.0
+D330	Lactiplantibacillus pentosus	SOURCE_LOCUS	R-E-H-Y	21	21	21	0	1.0	1.0
+D330	Lactiplantibacillus xiangfangensis	UNIQUE_SEQUENCE	R-E-H-Y	1	1	1	0	1.0	1.0
+D330	Lactiplantibacillus xiangfangensis	SOURCE_LOCUS	R-E-H-Y	1	1	1	0	1.0	1.0
+ALT332	ALL	UNIQUE_SEQUENCE	R-E-H-Y	13	13	13	0	1.0	1.0
+ALT332	ALL	SOURCE_LOCUS	R-E-H-Y	462	462	462	0	1.0	1.0
+ALT332	Lactiplantibacillus plantarum	UNIQUE_SEQUENCE	R-E-H-Y	7	7	7	0	1.0	1.0
+ALT332	Lactiplantibacillus plantarum	SOURCE_LOCUS	R-E-H-Y	411	411	411	0	1.0	1.0
+ALT332	OUTSIDE_L_PLANTARUM	UNIQUE_SEQUENCE	R-E-H-Y	7	7	7	0	1.0	1.0
+ALT332	OUTSIDE_L_PLANTARUM	SOURCE_LOCUS	R-E-H-Y	51	51	51	0	1.0	1.0
+ALT332	Lactiplantibacillus argentoratensis	UNIQUE_SEQUENCE	R-E-H-Y	1	1	1	0	1.0	1.0
+ALT332	Lactiplantibacillus argentoratensis	SOURCE_LOCUS	R-E-H-Y	16	16	16	0	1.0	1.0
+ALT332	Lactiplantibacillus brownii	UNIQUE_SEQUENCE	R-E-H-Y	1	1	1	0	1.0	1.0
+ALT332	Lactiplantibacillus brownii	SOURCE_LOCUS	R-E-H-Y	1	1	1	0	1.0	1.0
+ALT332	Lactiplantibacillus carotarum	UNIQUE_SEQUENCE	R-E-H-Y	1	1	1	0	1.0	1.0
+ALT332	Lactiplantibacillus carotarum	SOURCE_LOCUS	R-E-H-Y	1	1	1	0	1.0	1.0
+ALT332	Lactiplantibacillus kimchii	UNIQUE_SEQUENCE	R-E-H-Y	1	1	1	0	1.0	1.0
+ALT332	Lactiplantibacillus kimchii	SOURCE_LOCUS	R-E-H-Y	1	1	1	0	1.0	1.0
+ALT332	Lactiplantibacillus koreensis	UNIQUE_SEQUENCE	R-E-H-Y	1	1	1	0	1.0	1.0
+ALT332	Lactiplantibacillus koreensis	SOURCE_LOCUS	R-E-H-Y	1	1	1	0	1.0	1.0
+ALT332	Lactiplantibacillus paraplantarum	UNIQUE_SEQUENCE	R-E-H-Y	1	1	1	0	1.0	1.0
+ALT332	Lactiplantibacillus paraplantarum	SOURCE_LOCUS	R-E-H-Y	9	9	9	0	1.0	1.0
+ALT332	Lactiplantibacillus pentosus	UNIQUE_SEQUENCE	R-E-H-Y	1	1	1	0	1.0	1.0
+ALT332	Lactiplantibacillus pentosus	SOURCE_LOCUS	R-E-H-Y	21	21	21	0	1.0	1.0
+ALT332	Lactiplantibacillus xiangfangensis	UNIQUE_SEQUENCE	R-E-H-Y	1	1	1	0	1.0	1.0
+ALT332	Lactiplantibacillus xiangfangensis	SOURCE_LOCUS	R-E-H-Y	1	1	1	0	1.0	1.0
