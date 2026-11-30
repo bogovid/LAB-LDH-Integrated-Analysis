@@ -6,3 +6,12 @@
 - Package manifests and citation metadata carry no blanket project license. The nonpublic holding area is outside these public content notices.
 
 See [third-party notices](THIRD_PARTY_NOTICES.md) for attribution.
+
+## Version 1.1.0 additions
+
+CC BY 4.0 applies to author-controlled contributions
+in the additional companion files, to the extent controlled by the author.
+
+Third-party source fields retain applicable source terms.
+No blanket relicensing of third-party material is intended.
+The original replay software remains under MIT.

@@ -1,8 +1,8 @@
 cff-version: 1.2.0
-message: "Please cite the archived dataset using its Zenodo DOI."
-title: "JSCS lactate dehydrogenase-related proteins: integrated archive evidence"
+message: "Cite the version-specific Zenodo DOI after authorized publication."
+title: "Annotation, sequence ranking and structural conservation of lactate dehydrogenase-related proteins: archived research data"
 type: dataset
-abstract: "Rights-screened archived results for the JSCS study of annotation, sequence ranking and structural conservation in fermentation-associated lactate dehydrogenase-related proteins. Includes eligible S1–S7 evidence, the archived-results replay script and its inputs, selected artwork including experimental Figure 5B, and frozen figure values. The original study inputs, unpublished manuscript and remaining rights-held material are outside the public candidate."
+abstract: "Archived results, 20 reader companion files, reproducibility code and selected artwork for a study of LDH-related proteins."
 authors:
   - family-names: "Živković"
     given-names: "Bogovid"
@@ -15,8 +15,5 @@ keywords:
   - "sequence similarity"
   - "structural geometry"
   - "archived research data"
-
-version: "1.0.0"
-date-released: "2026-11-29"
-doi: "10.5281/zenodo.24651188"
-repository-code: "https://github.com/bogovid/LAB-LDH-Integrated-Analysis"
+version: "1.1.0"
+doi: "10.5281/zenodo.24682810"

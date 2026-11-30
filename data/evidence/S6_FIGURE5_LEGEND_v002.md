@@ -1,0 +1,5 @@
+# Figure 5. Homologous site geometry in predicted models and a deposited ligand contact
+
+**(A)** Rank-1 predicted structures of V5U004, D330 and ALT332 in the V5U004 coordinate frame, using the archived TM-align transformations. The gray cartoon is V5U004. Sticks depict mapped positions in chain A. Carbon atoms are blue for V5U004 (Arg238, Glu267, His285, Val99), green for D330 (Arg236, Glu265, His297, Tyr102), and orange for ALT332 (Arg235, Glu264, His296, Tyr101). Nitrogen and oxygen are colored by element. The models are shown without ligands.
+
+**(B)** Deposited 1DXY model 1, protein chain A. Sticks show Tyr100, Arg234, Glu263, His295 and the deposited 2-oxo-4-methylpentanoate (COI), conformer A (occupancy 0.50; label chain E, author chain A, residue 404). The dashed line denotes the **2.754 Å heavy-atom distance** between Tyr100 OH and COI O2. This crystallographic separation alone does not establish a hydrogen bond. NAD is present in the deposit and omitted from the view. The panels show different camera magnifications. The modeled side chains and the deposited ligand contact do not establish equivalent catalytic function or substrate specificity.

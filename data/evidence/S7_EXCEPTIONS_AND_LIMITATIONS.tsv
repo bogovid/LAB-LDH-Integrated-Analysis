@@ -1,0 +1,18 @@
+sequence_id	rank	category	detail
+SA1_de44b80ca81bd8038547abb2980eb9efedcce3e15dd70d1239f12b98cc5a9b0c	1	FROZEN_3_5A_THRESHOLD	Arg_His 3.1022 A
+SA1_de44b80ca81bd8038547abb2980eb9efedcce3e15dd70d1239f12b98cc5a9b0c	2	FROZEN_3_5A_THRESHOLD	Arg_His 3.3501 A
+SA1_de44b80ca81bd8038547abb2980eb9efedcce3e15dd70d1239f12b98cc5a9b0c	3	FROZEN_3_5A_THRESHOLD	Arg_His 3.3276 A
+SA1_de44b80ca81bd8038547abb2980eb9efedcce3e15dd70d1239f12b98cc5a9b0c	5	FROZEN_3_5A_THRESHOLD	Arg_His 3.3158 A
+SA1_fc5a0f592ce3ab2fbeeb4d684dea2f9a32698afb46c3d7fc770158baa0aa6e3b	1	FROZEN_3_5A_THRESHOLD	Arg_His 3.2018 A
+SA1_fc5a0f592ce3ab2fbeeb4d684dea2f9a32698afb46c3d7fc770158baa0aa6e3b	2	FROZEN_3_5A_THRESHOLD	Arg_His 3.2457 A
+SA1_fc5a0f592ce3ab2fbeeb4d684dea2f9a32698afb46c3d7fc770158baa0aa6e3b	3	FROZEN_3_5A_THRESHOLD	Arg_His 3.4538 A
+SA1_0966f180c11b144b6432493ed3499ae9f8dee0f6adcde1416c771a9d04ff1323	4	FROZEN_3_5A_THRESHOLD	Arg_His 3.3700 A
+SA1_1451ee73df709ab98bc813566adff966a20d68d7f27f4515aec86251825d0ba1	1	FROZEN_3_5A_THRESHOLD	Arg_His 3.1073 A
+SA1_1451ee73df709ab98bc813566adff966a20d68d7f27f4515aec86251825d0ba1	2	FROZEN_3_5A_THRESHOLD	Arg_His 3.0483 A
+SA1_04a0ffd94911711e2ed1315f0f5d9ee5769ef2f3c622542f110705f4aee72769	2	FROZEN_3_5A_THRESHOLD	Arg_His 3.2229 A
+SA1_04a0ffd94911711e2ed1315f0f5d9ee5769ef2f3c622542f110705f4aee72769	5	FROZEN_3_5A_THRESHOLD	Arg_His 3.2857 A
+PANEL		PROTOCOL	AF2_BATCH01 without templates; the template-enabled ColabFold batch used a different software commit. Settings are not a controlled template comparison.
+PANEL		DEPENDENCE	Ranks are correlated predictions, with shared modelling methods; only eight additional unique SA1 proteins.
+PANEL		KJS_SCOPE	Only three previously modelled KJS proteins; census exceptions are not structurally tested here.
+1XDW		ARCHIVED_ANCHOR	Archived Arg terminal metrics incomplete; no validated Tyr100 counterpart.
+PANEL		CONFIDENCE_SCOPE	pLDDT and directional PAE do not directly quantify side-chain rotamer uncertainty.
